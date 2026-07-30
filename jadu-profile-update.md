@@ -1,6 +1,6 @@
 # Jadu Profile Update — Dr Marco-Felipe King
 **Page:** https://eps.leeds.ac.uk/civil-engineering/staff/514/dr-marco-felipe-king
-**Prepared:** June 2026
+**Prepared:** July 2026
 
 Each section below maps to a field in the Jadu CMS editor. Text is ready to paste. Notes in *italics* are for your attention before pasting, not for the page itself.
 
@@ -46,7 +46,7 @@ Replace all current entries with the following. Remove the HECOIRA and REFRESH l
 
 ---
 
-I am a Lecturer in Building Engineering and Infection Transmission at the School of Civil Engineering, University of Leeds. I also serve as Director of the Water, Public Health and Environmental Engineering (WPE) Research Group and as Co-Director of the Healthy Buildings Network (HBN) Leeds.
+I am a Lecturer in Building Engineering and Infection Transmission at the School of Civil Engineering, University of Leeds. I serve as Director of the Water, Public Health and Environmental Engineering (WPE) Research Group, Co-Director of the Healthy Buildings Network (HBN) Leeds, Co-Director of the EPSRC Centre for Doctoral Training in Future Fluid Dynamics, and Treasurer of the UK Indoor Environments Group (UKIEG).
 
 My research sits at the intersection of computational fluid dynamics (CFD), epidemiology, and environmental engineering. I study how pathogens spread through the built environment — via airborne transmission, surface contact, and building ventilation systems — and develop evidence-based engineering strategies to reduce infection risk. I work with the NHS, industry partners, and international collaborators on experimental and computational studies that connect fundamental fluid mechanics to real-world public health outcomes. During the COVID-19 pandemic I contributed technical expertise to national scientific advisory groups on airborne transmission risk in buildings, informing guidance on hospital ward design, ventilation standards, and the use of air cleaning technologies.
 
@@ -60,15 +60,16 @@ I graduated from Durham University with a BSc in Mathematics (2008), and was awa
 
 ## 5. Responsibilities
 
-*Replace the three current list items with the following.*
+*Replace the current list items with the following.*
 
+- Co-Director, EPSRC Centre for Doctoral Training in Future Fluid Dynamics, University of Leeds
 - Director, Water, Public Health and Environmental Engineering (WPE) Research Group, University of Leeds
 - Co-Director, Healthy Buildings Network (HBN) Leeds
-- Committee Member and Webinar Coordinator, UK Indoor Environments Group (UKIEG)
+- Treasurer, UK Indoor Environments Group (UKIEG)
 - Lecturer: Indoor and Urban Air Quality (MSc/MEng)
 - Lecturer: Building Physics 3 (UG Level 3)
 
-*Removed: "Researcher Co-I on the EPSRC HECOIRA project" — this project has ended.*
+*Removed: "Researcher Co-I on the EPSRC HECOIRA project" — ended. Changed: UKIEG role updated from Webinar Coordinator to Treasurer. Added: CDT Co-Director.*
 
 ---
 
@@ -104,6 +105,24 @@ I work with the Medical Research Council and the NHS to bring the concept of pro
 
 ---
 
+## 6b. Healthy Buildings Network — Partner Networks
+
+*Use this block in the HBN description within the Profile field, or paste into any free-text "networks" section the CMS exposes. The HBN co-directs and coordinates with the following EPSRC-funded networks and partner organisations — link each name where the CMS allows hyperlinks.*
+
+The Healthy Buildings Network Leeds works in partnership with:
+
+| Network | Description | URL |
+|---|---|---|
+| HESTIA | Home Environment Solutions through Technology and Innovation for All | https://hestia-network.org |
+| AirHub | Air Hub: Engineering Healthier Indoor Environments | https://www.air-hub.org.uk |
+| BreatheIn | BREATHE IN EPSRC Micro Network+ | https://www.breathe-in.co.uk |
+| GreenIN | EPSRC GREENIN: Greening the Indoors | https://www.greenin.uk |
+| HEARTH | HEARTH: Health and Extreme heat, net-zero Retrofit and Transformation Hub | https://www.hearth.ac.uk |
+| CHILI | Child and Adolescent Health Impacts of Learning Indoor Environments | https://chili.ac.uk |
+| UKIEG | UK Indoor Environments Group | https://ukieg.org |
+
+---
+
 ## 7. Professional Memberships
 
 *Add FHEA to the existing list.*
@@ -133,10 +152,13 @@ I welcome enquiries from motivated and qualified applicants from all around the 
 | Item | What to check |
 |---|---|
 | SAGE advisory work | Name the specific committee(s) if you want to, or remove the sentence entirely |
+| CDT Co-Director since year | Add "since [year]" once confirmed — the search result credits Dr Oliver Harlen as lead; confirm your co-directorship start date |
 | WPE Director since year | The personal site says the role; add "since [year]" if appropriate |
 | Far-UVC paper citation | Confirm the 2025 *Building and Environment* paper is the one to cite here |
+| UKIEG Treasurer | Role updated from Webinar Coordinator — confirm the formal title is "Treasurer" |
+| HBN partner URLs | All seven partner URLs verified from www.healthybuildingsnetwork.org July 2026 — recheck if stale |
 | Microfluidic PhD project | A current PhD opportunity is listed on the personal site — add to Student Education if still open |
-| ISIAQ STC13 membership | The original text mentioned this committee — I removed it as it read oddly ("I committee member…"). Re-add to Professional Memberships if still current |
+| ISIAQ STC13 membership | The original text mentioned this committee — removed. Re-add to Professional Memberships if still current |
 | LEVN membership | Confirm still active |
 | Cardiff workshop | Confirm still running annually |
 | Module codes/levels | "Level 3 and 5" — confirm these are still the correct levels |

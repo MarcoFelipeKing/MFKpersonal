@@ -1,1 +1,7 @@
+Dr Marco-Felipe King is a Lecturer in Building Engineering and Infection Transmission at the School of Civil Engineering, University of Leeds. He is Director of the Water, Public Health and Environmental Engineering (WPE) Research Group, Co-Director of the Healthy Buildings Network (HBN) Leeds, Co-Director of the EPSRC Centre for Doctoral Training in Future Fluid Dynamics, and Treasurer of the UK Indoor Environments Group (UKIEG).
 
+His research uses computational fluid dynamics (CFD) and infection risk modelling to understand how pathogens spread through the built environment and to develop engineering strategies that reduce transmission risk. He has contributed technical expertise to national scientific advisory groups on airborne transmission during the COVID-19 pandemic, and collaborates with the NHS and industry partners on the real-world deployment of air cleaning technologies including Far-UVC irradiation.
+
+He holds a BSc in Mathematics from Durham University (2008), an MSc with distinction in CFD from the University of Leeds (2009), and a PhD from Leeds (2013). He is a Fellow of the Higher Education Academy (FHEA) and a member of the Infection Prevention Society and the Healthcare Infection Society.
+
+Contact: m.f.king@leeds.ac.uk | marcofelipeking.com | @MarcoFelipeKing
