@@ -1,1604 +1,241 @@
-<!-- https://lmarena.ai/es/c/019b2c9c-1cde-788a-bd23-496277dd1c37 -->
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- SEO METADATA -->
-    <title>Dr. Marco-Felipe King | Lecturer in Building Engineering &amp; Infection Control, Leeds</title>
-    <meta name="description" content="Dr. Marco-Felipe King — Lecturer at Leeds, Co-Director of the EPSRC CDT in Future Fluid Dynamics &amp; Healthy Buildings Network, Director of WPE. Expert in CFD, indoor air quality, bioaerosols, and infection control.">
-    <meta name="keywords" content="Marco-Felipe King, Leeds, CFD, Infection Control, Indoor Air Quality, SAGE, Bioaerosols, WPE Leeds, Healthy Buildings Network, UKIEG, Future Fluid Dynamics CDT">
-    <meta name="author" content="Dr. Marco-Felipe King">
-    <meta name="robots" content="index, follow">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Dr Marco-Felipe King | Building Engineering &amp; Infection Transmission, University of Leeds</title>
+    <meta name="description" content="Dr Marco-Felipe King — Lecturer at the University of Leeds, Co-Director of the EPSRC CDT in Future Fluid Dynamics and Healthy Buildings Network Leeds, Director of WPE. Research in CFD, indoor air quality, bioaerosols and infection transmission.">
+    <meta name="author" content="Dr Marco-Felipe King">
     <link rel="canonical" href="https://marcofelipeking.com/">
 
-    <!-- Open Graph -->
+    <!-- Open Graph / social cards -->
     <meta property="og:type" content="profile">
     <meta property="og:locale" content="en_GB">
-    <meta property="og:title" content="Dr. Marco-Felipe King | Building Engineering &amp; Infection Control">
-    <meta property="og:description" content="Lecturer at the University of Leeds &amp; Director of the WPE Research Group. Research in CFD, indoor air quality, bioaerosols, and infection transmission.">
+    <meta property="og:site_name" content="Dr Marco-Felipe King">
+    <meta property="og:title" content="Dr Marco-Felipe King | Building Engineering &amp; Infection Transmission">
+    <meta property="og:description" content="Lecturer at the University of Leeds researching CFD, indoor air quality, bioaerosols and infection transmission in buildings.">
     <meta property="og:url" content="https://marcofelipeking.com/">
-    <meta property="og:image" content="https://marcofelipeking.com/images/MFK_2025.jpg">
-    <meta property="og:image:alt" content="Dr. Marco-Felipe King">
-    <meta property="og:site_name" content="Dr. Marco-Felipe King">
-
-    <!-- Twitter Card -->
+    <meta property="og:image" content="https://marcofelipeking.com/images/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Portrait of Dr Marco-Felipe King">
+    <meta property="profile:first_name" content="Marco-Felipe">
+    <meta property="profile:last_name" content="King">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@MarcoFelipeKing">
     <meta name="twitter:creator" content="@MarcoFelipeKing">
-    <meta name="twitter:title" content="Dr. Marco-Felipe King | Building Engineering &amp; Infection Control">
-    <meta name="twitter:description" content="Lecturer at the University of Leeds &amp; Director of the WPE Research Group. Research in CFD, indoor air quality, bioaerosols, and infection transmission.">
-    <meta name="twitter:image" content="https://marcofelipeking.com/images/MFK_2025.jpg">
 
-    <link rel="preload" as="image" href="images/marco.JPEG">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d1424" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+    <!-- Apply a saved theme choice before first paint (otherwise CSS follows the OS setting) -->
+    <script>
+        try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- ECharts Core (single load) -->
-    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
-    <!-- ECharts WordCloud Plugin -->
-    <script src="https://cdn.jsdelivr.net/npm/echarts-wordcloud@2.1.0/dist/echarts-wordcloud.min.js"></script>
-    <style>
-        :root {
-            --primary: #1a365d;
-            --primary-light: #2c5282;
-            --accent: #3182ce;
-            --accent-light: #63b3ed;
-            --text: #1a202c;
-            --text-light: #4a5568;
-            --text-muted: #718096;
-            --bg: #ffffff;
-            --bg-alt: #f7fafc;
-            --bg-card: #ffffff;
-            --border: #e2e8f0;
-            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-            --wpe-blue: #77AAD4;
-            --wpe-navy: #6F8AC6;
-            --wpe-charcoal: #535254;
-            --wpe-lavender: #9F90C5;
-            --wpe-teal: #8AC9C1;
-        }
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css">
+    <script src="js/main.js" defer></script>
 
-        [data-theme="dark"] {
-            --primary: #90cdf4;
-            --primary-light: #63b3ed;
-            --accent: #63b3ed;
-            --accent-light: #90cdf4;
-            --text: #f7fafc;
-            --text-light: #e2e8f0;
-            --text-muted: #a0aec0;
-            --bg: #0f1729;
-            --bg-alt: #1a202c;
-            --bg-card: #1e2a3a;
-            --border: #2d3748;
-            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.2);
-            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -2px rgba(0, 0, 0, 0.3);
-        }
-
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        html { scroll-behavior: smooth; }
-        body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; transition: var(--transition); }
-
-        /* Navigation */
-        nav { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(255, 255, 255, 0.9); border-bottom: 1px solid var(--border); backdrop-filter: blur(10px); }
-        [data-theme="dark"] nav { background: rgba(15, 23, 41, 0.9); }
-        .nav-container { max-width: 1200px; margin: 0 auto; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
-        .nav-logo { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; color: var(--primary); text-decoration: none; }
-        .nav-links { display: flex; gap: 2rem; list-style: none; align-items: center; }
-        .nav-links a { color: var(--text-light); text-decoration: none; font-size: 0.95rem; font-weight: 500; transition: var(--transition); position: relative; }
-        .nav-links a:hover { color: var(--accent); }
-        .theme-toggle { background: var(--bg-alt); border: 1px solid var(--border); padding: 0.5rem; border-radius: 50%; cursor: pointer; color: var(--text); width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; }
-        .mobile-menu-btn { display: none; background: none; border: none; font-size: 1.5rem; color: var(--text); cursor: pointer; }
-
-        /* Hero Section */
-        .hero { min-height: 90vh; display: flex; align-items: center; padding: 8rem 2rem 4rem; background: linear-gradient(135deg, var(--bg) 0%, var(--bg-alt) 100%); position: relative; overflow: hidden; }
-        .hero-container { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; position: relative; z-index: 1; }
-        .hero-content h1 { font-family: 'Playfair Display', serif; font-size: 3.5rem; font-weight: 700; line-height: 1.2; margin-bottom: 0.5rem; color: var(--primary); }
-        .hero-content .subtitle { font-size: 1.25rem; color: var(--accent); margin-bottom: 1.5rem; font-weight: 500; }
-        .hero-content p { font-size: 1.1rem; color: var(--text-light); margin-bottom: 2rem; max-width: 500px; }
-        
-        .hero-stats { display: flex; gap: 3rem; margin-bottom: 2rem; }
-        .stat-number { font-size: 2.5rem; font-weight: 700; color: var(--primary); display: block; text-align: center; }
-        .stat-label { font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; display: block; text-align: center; }
-        
-        .hero-buttons { display: flex; gap: 1rem; flex-wrap: wrap; }
-        .btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.875rem 1.75rem; border-radius: 8px; font-weight: 600; font-size: 0.95rem; text-decoration: none; transition: var(--transition); cursor: pointer; border: none; }
-        .btn-primary { background: var(--accent); color: white; }
-        .btn-primary:hover { background: var(--primary); transform: translateY(-2px); box-shadow: var(--shadow-lg); }
-        .btn-secondary { background: transparent; color: var(--text); border: 2px solid var(--border); }
-        .btn-secondary:hover { border-color: var(--accent); color: var(--accent); }
-        .btn-wpe {
-            background: var(--wpe-navy);
-            color: white;
-            font-weight: 700;
-            border-radius: 30px;
-            padding: 0.9rem 2rem;
-            transition: all 0.3s ease;
-            }
-            .btn-wpe:hover {
-            background: var(--wpe-teal);
-            color: var(--wpe-charcoal);
-            transform: translateY(-3px);
-            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
-            }
-        .hero-image-wrapper { position: relative; width: 400px; height: 400px; margin: 0 auto; }
-        .hero-image-wrapper img { width: 100%; height: 100%; object-fit: cover; border-radius: 20px; box-shadow: var(--shadow-lg); }
-
-        /* LOGO STRIP STYLES */
-        .logo-strip { background: var(--bg); padding: 2rem 0; border-bottom: 1px solid var(--border); }
-        .logo-text { text-align: center; font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.5rem; text-transform: uppercase; letter-spacing: 1px; }
-        .logo-grid { display: flex; justify-content: center; align-items: center; gap: 3rem; flex-wrap: wrap; }
-        .org-logo { height: 60px; width: auto; object-fit: contain; filter: grayscale(100%); opacity: 0.7; transition: all 0.3s ease; }
-        .logo-grid:hover .org-logo { filter: grayscale(0%); opacity: 1; }
-        [data-theme="dark"] .org-logo { filter: grayscale(100%) invert(1); }
-        [data-theme="dark"] .logo-grid:hover .org-logo { filter: invert(0); }
-
-        /* ========================================
-   WPE LEADERSHIP SECTION
-   ======================================== */
-
-        /* Color Variables - Add to your :root if not already defined */
-        :root {
-            --wpe-teal: #8AC9C1;
-            --wpe-blue: #6BA3D6;
-            --wpe-lavender: #9F90C5;
-            --wpe-navy: #2C3E50;
-            --wpe-charcoal: #34495E;
-        }
-
-        /* Section Container */
-        .wpe-section {
-            position: relative;
-            padding: 5rem 0;
-            background: linear-gradient(135deg, var(--wpe-teal) 0%, var(--wpe-blue) 50%, var(--wpe-lavender) 100%);
-            overflow: hidden;
-        }
-
-        /* Background Image Overlay */
-        .wpe-section::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: url('images/cfd_SilsoePic1.png') center/cover no-repeat;
-            opacity: 0.1;
-            pointer-events: none;
-        }
-
-        /* Subtle Pattern Overlay */
-        .wpe-bg-pattern {
-            position: absolute;
-            inset: 0;
-            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
-            pointer-events: none;
-        }
-
-        /* Light Gradient Overlay */
-        .wpe-section::after {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: radial-gradient(ellipse at 30% 0%, rgba(255,255,255,0.3), transparent 60%);
-            pointer-events: none;
-        }
-
-        /* Ensure content is above overlays */
-        .wpe-section .section-container {
-            position: relative;
-            z-index: 2;
-        }
-
-        /* Header */
-        .wpe-header {
-            text-align: center;
-            margin-bottom: 2.5rem;
-        }
-
-        .wpe-label {
-            display: inline-block;
-            font-size: 0.75rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            color: var(--wpe-navy);
-            background: rgba(255, 255, 255, 0.9);
-            padding: 0.4rem 1rem;
-            border-radius: 20px;
-            margin-bottom: 1rem;
-        }
-
-        .wpe-header h2 {
-            font-size: 2rem;
-            font-weight: 700;
-            color: white;
-            margin-bottom: 0.75rem;
-            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-        }
-
-        .wpe-header p {
-            font-size: 1.05rem;
-            color: rgba(255, 255, 255, 0.9);
-            max-width: 600px;
-            margin: 0 auto;
-            line-height: 1.6;
-        }
-
-        /* Director Card */
-        .wpe-director-card {
-            display: flex;
-            align-items: center;
-            gap: 1.5rem;
-            background: white;
-            padding: 1.5rem 2rem;
-            border-radius: 16px;
-            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
-            margin-bottom: 2.5rem;
-            max-width: 700px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-
-        .director-badge {
-            flex-shrink: 0;
-            width: 60px;
-            height: 60px;
-            background: linear-gradient(135deg, var(--wpe-teal), var(--wpe-blue));
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-size: 1.5rem;
-        }
-
-        .director-info {
-            flex: 1;
-        }
-
-        .director-role {
-            display: block;
-            font-size: 1.1rem;
-            font-weight: 700;
-            color: var(--wpe-navy);
-            margin-bottom: 0.25rem;
-        }
-
-        .director-info p {
-            font-size: 0.9rem;
-            color: var(--wpe-charcoal);
-            margin: 0;
-            line-height: 1.5;
-        }
-
-        .director-since {
-            flex-shrink: 0;
-            text-align: center;
-            padding-left: 1.5rem;
-            border-left: 1px solid #e0e0e0;
-        }
-
-        .since-label {
-            display: block;
-            font-size: 0.7rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            color: #999;
-            margin-bottom: 0.25rem;
-        }
-
-        .since-year {
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: var(--wpe-blue);
-        }
-
-        /* Stats */
-        .wpe-stats {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 1rem;
-            margin-bottom: 2.5rem;
-        }
-
-        .wpe-stat {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-            background: rgba(255, 255, 255, 0.15);
-            backdrop-filter: blur(10px);
-            padding: 1.25rem;
-            border-radius: 12px;
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            transition: transform 0.2s, background 0.2s;
-        }
-
-        .wpe-stat:hover {
-            transform: translateY(-3px);
-            background: rgba(255, 255, 255, 0.25);
-        }
-
-        .wpe-stat-icon {
-            flex-shrink: 0;
-            width: 45px;
-            height: 45px;
-            background: rgba(255, 255, 255, 0.9);
-            border-radius: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--wpe-navy);
-            font-size: 1.1rem;
-        }
-
-        .wpe-stat-content {
-            display: flex;
-            flex-direction: column;
-        }
-
-        .wpe-stat-num {
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: white;
-            line-height: 1.2;
-        }
-
-        .wpe-stat-label {
-            font-size: 0.8rem;
-            color: rgba(255, 255, 255, 0.85);
-        }
-
-        /* Research Themes */
-        .wpe-themes {
-            margin-bottom: 2rem;
-        }
-
-        .wpe-themes-title {
-            text-align: center;
-            font-size: 1.1rem;
-            font-weight: 600;
-            color: white;
-            margin-bottom: 1.5rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
-        .wpe-grid {
-            display: grid;
-            grid-template-columns: repeat(5, 1fr);
-            gap: 1rem;
-        }
-
-        /* Theme Cards */
-        .wpe-card {
-            position: relative;
-            background: rgba(255, 255, 255, 0.95);
-            padding: 1.5rem 1.25rem;
-            border-radius: 12px;
-            text-align: center;
-            border-top: 4px solid transparent;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-            transition: transform 0.3s, box-shadow 0.3s;
-        }
-
-        .wpe-card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
-        }
-
-        /* Card Topic Colors */
-        .wpe-card[data-topic="air"] { border-top-color: var(--wpe-blue); }
-        .wpe-card[data-topic="biores"] { border-top-color: #27ae60; }
-        .wpe-card[data-topic="health"] { border-top-color: var(--wpe-lavender); }
-        .wpe-card[data-topic="sanitation"] { border-top-color: var(--wpe-charcoal); }
-        .wpe-card[data-topic="water"] { border-top-color: var(--wpe-teal); }
-
-        .wpe-card-icon {
-            width: 50px;
-            height: 50px;
-            margin: 0 auto 1rem;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.25rem;
-            color: white;
-        }
-
-        .wpe-card[data-topic="air"] .wpe-card-icon { background: var(--wpe-blue); }
-        .wpe-card[data-topic="biores"] .wpe-card-icon { background: #27ae60; }
-        .wpe-card[data-topic="health"] .wpe-card-icon { background: var(--wpe-lavender); }
-        .wpe-card[data-topic="sanitation"] .wpe-card-icon { background: var(--wpe-charcoal); }
-        .wpe-card[data-topic="water"] .wpe-card-icon { background: var(--wpe-teal); }
-
-        .wpe-card h4 {
-            font-size: 1rem;
-            font-weight: 600;
-            color: var(--wpe-navy);
-            margin-bottom: 0.5rem;
-        }
-
-        .wpe-card p {
-            font-size: 0.8rem;
-            color: var(--wpe-charcoal);
-            line-height: 1.5;
-            margin: 0;
-        }
-
-        /* "Your Primary Theme" Tag */
-        .wpe-card-tag {
-            position: absolute;
-            top: -10px;
-            right: 10px;
-            background: linear-gradient(135deg, #FFD93D, #FF6B6B);
-            color: #1a1a2e;
-            font-size: 0.6rem;
-            font-weight: 700;
-            padding: 0.25rem 0.6rem;
-            border-radius: 8px;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-        }
-
-        /* CTA Button */
-        .wpe-cta {
-            text-align: center;
-            margin-top: 2rem;
-        }
-
-        .btn-wpe {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.75rem;
-            padding: 1rem 2rem;
-            background: white;
-            color: var(--wpe-navy);
-            font-size: 1rem;
-            font-weight: 600;
-            text-decoration: none;
-            border-radius: 50px;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
-            transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
-        }
-
-        .btn-wpe:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
-            background: var(--wpe-navy);
-            color: white;
-        }
-
-        .btn-wpe i {
-            transition: transform 0.2s;
-        }
-
-        .btn-wpe:hover i {
-            transform: translateX(4px);
-        }
-
-        /* ========================================
-        RESPONSIVE DESIGN
-        ======================================== */
-
-        @media (max-width: 1024px) {
-            .wpe-grid {
-                grid-template-columns: repeat(3, 1fr);
-            }
-            
-            .wpe-stats {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-
-        @media (max-width: 768px) {
-            .wpe-section {
-                padding: 3rem 0;
-            }
-            
-            .wpe-header h2 {
-                font-size: 1.5rem;
-            }
-            
-            .wpe-header p {
-                font-size: 0.95rem;
-            }
-            
-            /* Director Card - Stack on mobile */
-            .wpe-director-card {
-                flex-direction: column;
-                text-align: center;
-                padding: 1.5rem;
-            }
-            
-            .director-since {
-                padding-left: 0;
-                padding-top: 1rem;
-                border-left: none;
-                border-top: 1px solid #e0e0e0;
-                width: 100%;
-            }
-            
-            /* Stats - 2 columns on tablet, stacked on mobile */
-            .wpe-stats {
-                grid-template-columns: repeat(2, 1fr);
-                gap: 0.75rem;
-            }
-            
-            .wpe-stat {
-                padding: 1rem;
-            }
-            
-            .wpe-stat-num {
-                font-size: 1.25rem;
-            }
-            
-            /* Theme Cards - 2 columns */
-            .wpe-grid {
-                grid-template-columns: repeat(2, 1fr);
-                gap: 0.75rem;
-            }
-            
-            .wpe-card {
-                padding: 1.25rem 1rem;
-            }
-            
-            .wpe-card-icon {
-                width: 40px;
-                height: 40px;
-                font-size: 1rem;
-            }
-            
-            .wpe-card h4 {
-                font-size: 0.9rem;
-            }
-            
-            .wpe-card p {
-                font-size: 0.75rem;
-            }
-            
-            .wpe-card-tag {
-                font-size: 0.55rem;
-                padding: 0.2rem 0.4rem;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .wpe-stats {
-                grid-template-columns: 1fr;
-            }
-            
-            .wpe-stat {
-                justify-content: center;
-            }
-            
-            .wpe-grid {
-                grid-template-columns: 1fr;
-            }
-            
-            .btn-wpe {
-                width: 100%;
-                justify-content: center;
-            }
-        }
-
-        /* LATEST ACTIVITY STYLES */
-        .news-banner { background: var(--bg-alt); padding: 1.5rem 0; border-bottom: 1px solid var(--border); }
-        .news-container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; display: flex; align-items: center; gap: 2rem; }
-        .news-label { font-weight: 700; color: var(--accent); text-transform: uppercase; font-size: 0.85rem; white-space: nowrap; }
-        .news-item { display: flex; align-items: center; gap: 1rem; color: var(--text-light); font-size: 0.95rem; }
-        .news-date { background: var(--bg-card); border: 1px solid var(--border); padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.8rem; font-weight: 600; }
-
-        /* Sections General */
-        section { padding: 6rem 2rem; }
-        .section-container { max-width: 1200px; margin: 0 auto; }
-        .section-header { text-align: center; margin-bottom: 4rem; }
-        .section-header h2 { font-family: 'Playfair Display', serif; font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem; }
-        .section-divider { width: 60px; height: 4px; background: var(--accent); margin: 1rem auto 0; border-radius: 2px; }
-
-        /* HBN & About */
-        .about-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 4rem; }
-        .hbn-card { background: var(--bg-card); border-radius: 16px; padding: 2rem; border: 1px solid var(--border); border-left: 5px solid #2ecc71; box-shadow: var(--shadow); margin-top: 1rem; }
-        .hbn-card h4 { color: var(--text); font-size: 1.2rem; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem; }
-        .hbn-card-role { display: inline-block; background: rgba(46, 204, 113, 0.15); color: #27ae60; padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.8rem; font-weight: 700; margin-bottom: 1rem; }
-        .hbn-link { color: var(--accent); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 1rem; }
-
-        /* MEDIA / CFD VIDEOS SECTION */
-        .media-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 2rem; }
-        .video-card { background: var(--bg-card); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); border: 1px solid var(--border); }
-        .video-wrapper { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; }
-        .video-wrapper iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
-        .video-caption { padding: 1.5rem; }
-        .video-caption h3 { font-size: 1.1rem; margin-bottom: 0.5rem; }
-        .video-caption p { font-size: 0.9rem; color: var(--text-muted); }
-
-        /* PHD TEAM GRID */
-        .team-section { background: var(--bg-alt); }
-        .team-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 2rem; margin-top: 2rem; }
-        .team-member { text-align: center; background: var(--bg-card); padding: 1.5rem; border-radius: 16px; border: 1px solid var(--border); transition: var(--transition); }
-        .team-member:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); border-color: var(--accent); }
-        .member-photo { width: 100px; height: 100px; border-radius: 50%; object-fit: cover; margin-bottom: 1rem; border: 3px solid var(--bg-alt); box-shadow: var(--shadow); }
-        .member-name { font-weight: 600; color: var(--text); font-size: 1.1rem; margin-bottom: 0.25rem; }
-        .member-topic { font-size: 0.85rem; color: var(--accent); font-weight: 500; margin-bottom: 0.5rem; }
-        .member-bio { font-size: 0.8rem; color: var(--text-muted); line-height: 1.5; }
-
-        /* Vis Section */
-        .vis-container { background: var(--bg-card); border-radius: 16px; padding: 1.5rem; border: 1px solid var(--border); box-shadow: var(--shadow); height: 500px; position: relative; }
-        .vis-title { position: absolute; top: 1.5rem; left: 1.5rem; z-index: 10; font-size: 1.1rem; font-weight: 600; color: var(--text-light); background: rgba(255,255,255,0.8); padding: 0.25rem 0.5rem; border-radius: 4px; }
-        
-        /* Contact/Footer */
-        .contact { background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%); color: white; }
-        .contact-card { background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border-radius: 16px; padding: 2rem; text-align: center; }
-        footer { background: var(--bg-alt); padding: 3rem 2rem; text-align: center; border-top: 1px solid var(--border); }
-        .footer-social a { width: 45px; height: 45px; background: var(--bg); border: 1px solid var(--border); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--text); margin: 0 0.5rem; text-decoration: none; }
-
-        /* Mobile */
-        @media (max-width: 1024px) {
-            .wpe-grid { grid-template-columns: repeat(3, 1fr); }
-        }
-        @media (max-width: 768px) {
-            .hero-container, .about-grid, .media-grid, .vis-grid { grid-template-columns: 1fr; }
-            .wpe-grid { grid-template-columns: repeat(2, 1fr); }
-            .hero-image-wrapper { width: 300px; height: 300px; }
-            .nav-links { display: none; } 
-            .mobile-menu-btn { display: block; }
-            .news-container { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
-        }
-        @media (max-width: 480px) {
-            .wpe-grid { grid-template-columns: 1fr; }
-            .wpe-stats { flex-direction: column; gap: 1rem; }
-        }
-        /* Stats Bar */
-        .stats-bar {
-            display: flex;
-            gap: 2rem;
-            justify-content: center;
-            margin: 2rem 0;
-            padding: 1.5rem;
-            background: var(--card-bg);
-            border-radius: 12px;
-        }
-
-        .stat-item {
-            text-align: center;
-        }
-
-        .stat-number {
-            display: block;
-            font-size: 2.5rem;
-            font-weight: 700;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            -webkit-background-clip: text;
-            background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-        .stat-label {
-            font-size: 0.9rem;
-            color: var(--text-secondary);
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
-        /* Timeline Controls */
-        .timeline-controls {
-            display: flex;
-            gap: 1rem;
-            justify-content: center;
-            margin: 2rem 0;
-            flex-wrap: wrap;
-        }
-
-        .period-btn {
-            padding: 0.75rem 1.5rem;
-            border: 2px solid var(--border-color);
-            background: transparent;
-            border-radius: 25px;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            font-weight: 600;
-        }
-
-        .period-btn:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-        }
-
-        .period-btn.active {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            border-color: transparent;
-        }
-
-        /* Theme Cards */
-        .themes-section {
-            margin-top: 3rem;
-        }
-
-        .theme-clusters {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 1.5rem;
-            margin-top: 1.5rem;
-        }
-
-        .theme-card {
-            background: var(--card-bg);
-            padding: 1.5rem;
-            border-radius: 12px;
-            border-left: 4px solid var(--theme-color);
-            transition: all 0.3s ease;
-            cursor: pointer;
-        }
-
-        .theme-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 8px 24px rgba(0,0,0,0.15);
-        }
-
-        .theme-icon {
-            font-size: 2.5rem;
-            margin-bottom: 0.5rem;
-        }
-
-        .theme-title {
-            font-size: 1.1rem;
-            font-weight: 700;
-            margin-bottom: 0.5rem;
-        }
-
-        .theme-keywords {
-            font-size: 0.85rem;
-            color: var(--text-secondary);
-            margin-bottom: 0.75rem;
-        }
-
-        .theme-count {
-            font-size: 0.9rem;
-            color: var(--theme-color);
-            font-weight: 600;
-        }
-
-        /* Collaborator Ranking */
-        #collaboratorRanking {
-            max-height: 500px;
-            overflow-y: auto;
-        }
-
-        .collab-item {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-            padding: 0.75rem;
-            margin-bottom: 0.5rem;
-            background: var(--card-bg);
-            border-radius: 8px;
-            transition: all 0.2s ease;
-        }
-
-        .collab-item:hover {
-            background: var(--hover-bg);
-            transform: translateX(5px);
-        }
-
-        .collab-rank {
-            font-size: 1.2rem;
-            font-weight: 700;
-            color: var(--text-secondary);
-            min-width: 30px;
-        }
-
-        .collab-info {
-            flex: 1;
-        }
-
-        .collab-name {
-            font-weight: 600;
-            margin-bottom: 0.25rem;
-        }
-
-        .collab-bar {
-            height: 6px;
-            background: linear-gradient(90deg, #667eea, #764ba2);
-            border-radius: 3px;
-            transition: width 0.5s ease;
-        }
-
-        .collab-papers {
-            font-size: 0.9rem;
-            font-weight: 600;
-            color: #667eea;
-        }
-
-        /* ========================================
-        PUBLICATIONS SECTION
-        ======================================== */
-
-        .publications-section {
-            padding: 5rem 0;
-            background: var(--bg);
-        }
-
-        /* Controls: Search + Filters */
-        .pub-controls {
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-            margin-bottom: 2rem;
-        }
-
-        .pub-search {
-            position: relative;
-            max-width: 400px;
-        }
-
-        .pub-search i {
-            position: absolute;
-            left: 1rem;
-            top: 50%;
-            transform: translateY(-50%);
-            color: var(--text-muted);
-        }
-
-        .pub-search input {
-            width: 100%;
-            padding: 0.75rem 1rem 0.75rem 2.75rem;
-            border: 1px solid var(--border);
-            border-radius: 8px;
-            background: var(--bg-card);
-            color: var(--text);
-            font-size: 0.95rem;
-            transition: border-color 0.2s, box-shadow 0.2s;
-        }
-
-        .pub-search input:focus {
-            outline: none;
-            border-color: var(--accent);
-            box-shadow: 0 0 0 3px rgba(78, 205, 196, 0.1);
-        }
-
-        .pub-filters {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.5rem;
-        }
-
-        .pub-filter-btn {
-            padding: 0.5rem 1rem;
-            border: 1px solid var(--border);
-            border-radius: 20px;
-            background: var(--bg-card);
-            color: var(--text-muted);
-            font-size: 0.85rem;
-            cursor: pointer;
-            transition: all 0.2s;
-        }
-
-        .pub-filter-btn:hover {
-            border-color: var(--accent);
-            color: var(--accent);
-        }
-
-        .pub-filter-btn.active {
-            background: var(--accent);
-            border-color: var(--accent);
-            color: white;
-        }
-
-        /* Publication List */
-        .pub-list {
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
-        }
-
-        /* Publication Card */
-        .pub-card {
-            position: relative;
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 1.5rem;
-            transition: transform 0.2s, box-shadow 0.2s;
-        }
-
-        .pub-card:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
-        }
-
-        .pub-card.featured {
-            border-left: 4px solid var(--accent);
-        }
-
-        .pub-card.hidden {
-            display: none;
-        }
-
-        /* Badge */
-        .pub-badge {
-            position: absolute;
-            top: 1rem;
-            right: 1rem;
-            background: linear-gradient(135deg, #FFD93D, #FF6B6B);
-            color: #1a1a2e;
-            font-size: 0.7rem;
-            font-weight: 700;
-            padding: 0.25rem 0.75rem;
-            border-radius: 12px;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-        }
-
-        /* Title */
-        .pub-title {
-            font-size: 1.1rem;
-            font-weight: 600;
-            line-height: 1.4;
-            margin-bottom: 0.75rem;
-            padding-right: 6rem; /* Space for badge */
-        }
-
-        .pub-title a {
-            color: var(--text);
-            text-decoration: none;
-            transition: color 0.2s;
-        }
-
-        .pub-title a:hover {
-            color: var(--accent);
-        }
-
-        /* Authors */
-        .pub-authors {
-            font-size: 0.9rem;
-            color: var(--text-light);
-            margin-bottom: 0.5rem;
-        }
-
-        .pub-authors strong {
-            color: var(--primary);
-        }
-
-        /* Venue (Journal info) */
-        .pub-venue {
-            font-size: 0.85rem;
-            color: var(--text-muted);
-            margin-bottom: 1rem;
-        }
-
-        .pub-venue i {
-            color: var(--accent);
-            margin-right: 0.5rem;
-        }
-
-        .pub-meta {
-            opacity: 0.7;
-        }
-
-        /* Abstract Toggle */
-        .pub-abstract {
-            margin-bottom: 1rem;
-        }
-
-        .abstract-toggle {
-            background: none;
-            border: none;
-            color: var(--accent);
-            font-size: 0.85rem;
-            cursor: pointer;
-            padding: 0;
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            transition: color 0.2s;
-        }
-
-        .abstract-toggle:hover {
-            color: var(--primary);
-        }
-
-        .abstract-toggle i {
-            transition: transform 0.3s;
-            font-size: 0.7rem;
-        }
-
-        .abstract-content {
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.4s ease, padding 0.3s ease;
-        }
-
-        .abstract-content p {
-            padding-top: 0.75rem;
-            font-size: 0.9rem;
-            line-height: 1.7;
-            color: var(--text-light);
-            border-left: 2px solid var(--border);
-            padding-left: 1rem;
-            margin: 0;
-        }
-
-        .pub-abstract.open .abstract-toggle i {
-            transform: rotate(180deg);
-        }
-
-        .pub-abstract.open .abstract-content {
-            max-height: 500px;
-        }
-
-        /* Metrics */
-        .pub-metrics {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1rem;
-            margin-bottom: 1rem;
-            font-size: 0.8rem;
-        }
-
-        .pub-citations {
-            color: var(--text-muted);
-        }
-
-        .pub-citations i {
-            margin-right: 0.3rem;
-            color: var(--accent);
-        }
-
-        .pub-access {
-            display: flex;
-            align-items: center;
-            gap: 0.3rem;
-        }
-
-        .pub-access.open-access {
-            color: #27ae60;
-        }
-
-        .pub-access.open-access i {
-            color: #27ae60;
-        }
-
-        /* Action Buttons */
-        .pub-actions {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.5rem;
-        }
-
-        .pub-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.4rem;
-            padding: 0.4rem 0.8rem;
-            font-size: 0.8rem;
-            border: 1px solid var(--border);
-            border-radius: 6px;
-            background: transparent;
-            color: var(--text-muted);
-            text-decoration: none;
-            cursor: pointer;
-            transition: all 0.2s;
-        }
-
-        .pub-btn:hover {
-            border-color: var(--accent);
-            color: var(--accent);
-            background: rgba(78, 205, 196, 0.05);
-        }
-
-        .pub-btn i {
-            font-size: 0.75rem;
-        }
-
-        /* Copy confirmation animation */
-        .pub-btn.copied {
-            border-color: #27ae60;
-            color: #27ae60;
-            background: rgba(39, 174, 96, 0.1);
-        }
-
-        /* Footer */
-        .pub-footer {
-            text-align: center;
-            margin-top: 2.5rem;
-        }
-
-        /* Responsive */
-        @media (max-width: 768px) {
-            .pub-title {
-                font-size: 1rem;
-                padding-right: 0;
-            }
-            
-            .pub-badge {
-                position: static;
-                display: inline-block;
-                margin-bottom: 0.75rem;
-            }
-            
-            .pub-card {
-                padding: 1.25rem;
-            }
-            
-            .pub-actions {
-                flex-direction: column;
-            }
-            
-            .pub-btn {
-                justify-content: center;
-            }
-        }
-
-        @media (min-width: 768px) {
-            .pub-controls {
-                flex-direction: row;
-                justify-content: space-between;
-                align-items: center;
-            }
-        }
-        /* ========================================
-        COLLABORATORS SECTION
-        ======================================== */
-
-        .collaborators-section {
-            padding: 5rem 0;
-            background: var(--bg);
-        }
-
-        /* Stats Bar */
-        .collab-stats {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 2rem;
-            margin-bottom: 3rem;
-            padding: 1.5rem 2rem;
-            background: var(--bg-card);
-            border-radius: 12px;
-            border: 1px solid var(--border);
-        }
-
-        .collab-stat {
-            text-align: center;
-        }
-
-        .collab-stat-num {
-            display: block;
-            font-size: 2rem;
-            font-weight: 700;
-            color: var(--accent);
-            line-height: 1;
-        }
-
-        .collab-stat-label {
-            font-size: 0.85rem;
-            color: var(--text-muted);
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-        }
-
-        /* Collaborator Grid */
-        .collab-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-            gap: 1.5rem;
-            margin-bottom: 3rem;
-        }
-
-        /* Collaborator Card */
-        .collab-card {
-            display: flex;
-            gap: 1.25rem;
-            padding: 1.5rem;
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
-        }
-
-        .collab-card:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-            border-color: var(--accent);
-        }
-
-        /* Photo */
-        .collab-photo {
-            position: relative;
-            flex-shrink: 0;
-            width: 80px;
-            height: 80px;
-            border-radius: 50%;
-            overflow: hidden;
-            background: linear-gradient(135deg, var(--primary), var(--accent));
-        }
-
-        .collab-photo img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        .collab-photo-overlay {
-            position: absolute;
-            inset: 0;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: linear-gradient(135deg, var(--primary), var(--accent));
-            color: white;
-            font-size: 2rem;
-        }
-
-        /* Info */
-        .collab-info {
-            flex: 1;
-            min-width: 0;
-        }
-
-        .collab-name {
-            font-size: 1.1rem;
-            font-weight: 600;
-            color: var(--text);
-            margin-bottom: 0.25rem;
-            line-height: 1.3;
-        }
-
-        .collab-role {
-            font-size: 0.85rem;
-            color: var(--text-light);
-            margin-bottom: 0.25rem;
-        }
-
-        .collab-institution {
-            font-size: 0.8rem;
-            color: var(--text-muted);
-            margin-bottom: 0.75rem;
-        }
-
-        .collab-institution i {
-            margin-right: 0.4rem;
-            color: var(--accent);
-        }
-
-        /* Focus Tags */
-        .collab-focus {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.4rem;
-            margin-bottom: 0.75rem;
-        }
-
-        .focus-tag {
-            font-size: 0.7rem;
-            padding: 0.2rem 0.5rem;
-            background: rgba(78, 205, 196, 0.1);
-            color: var(--accent);
-            border-radius: 4px;
-            border: 1px solid rgba(78, 205, 196, 0.3);
-        }
-
-        /* Meta (joint papers) */
-        .collab-meta {
-            margin-bottom: 0.5rem;
-        }
-
-        .joint-papers {
-            font-size: 0.8rem;
-            color: var(--text-muted);
-        }
-
-        .joint-papers i {
-            margin-right: 0.3rem;
-            color: var(--accent);
-        }
-
-        /* Links */
-        .collab-links {
-            display: flex;
-            gap: 0.5rem;
-        }
-
-        .collab-links a {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 32px;
-            height: 32px;
-            border-radius: 50%;
-            background: var(--bg);
-            color: var(--text-muted);
-            font-size: 0.85rem;
-            transition: all 0.2s;
-            border: 1px solid var(--border);
-        }
-
-        .collab-links a:hover {
-            background: var(--accent);
-            color: white;
-            border-color: var(--accent);
-        }
-
-        /* Institution Logos */
-        .collab-institutions {
-            text-align: center;
-            margin-bottom: 3rem;
-            padding: 2rem;
-            background: var(--bg-card);
-            border-radius: 12px;
-            border: 1px solid var(--border);
-        }
-
-        .collab-institutions h3 {
-            font-size: 1rem;
-            color: var(--text-muted);
-            margin-bottom: 1.5rem;
-            font-weight: 500;
-        }
-
-        .institution-logos {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 2rem;
-        }
-
-        .institution-logos img {
-            height: 40px;
-            width: auto;
-            opacity: 0.7;
-            filter: grayscale(100%);
-            transition: all 0.3s;
-        }
-
-        .institution-logos img:hover {
-            opacity: 1;
-            filter: grayscale(0%);
-        }
-
-        /* Research Themes */
-        .themes-section {
-            text-align: center;
-        }
-
-        .themes-section h3 {
-            font-size: 1.25rem;
-            color: var(--text);
-            margin-bottom: 1.5rem;
-        }
-
-        .theme-clusters {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 1rem;
-        }
-
-        .theme-card {
-            padding: 1.5rem;
-            background: var(--bg-card);
-            border-radius: 12px;
-            border: 1px solid var(--border);
-            border-top: 3px solid var(--theme-color);
-            transition: transform 0.2s, box-shadow 0.2s;
-        }
-
-        .theme-card:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
-        }
-
-        .theme-icon {
-            font-size: 1.5rem;
-            color: var(--theme-color);
-            margin-bottom: 0.75rem;
-        }
-
-        .theme-title {
-            font-size: 1rem;
-            font-weight: 600;
-            color: var(--text);
-            margin-bottom: 0.5rem;
-        }
-
-        .theme-keywords {
-            font-size: 0.8rem;
-            color: var(--text-muted);
-            margin-bottom: 0.75rem;
-        }
-
-        .theme-count {
-            font-size: 0.75rem;
-            color: var(--accent);
-            font-weight: 600;
-        }
-
-        /* Responsive */
-        @media (max-width: 768px) {
-            .collab-grid {
-                grid-template-columns: 1fr;
-            }
-            
-            .collab-card {
-                flex-direction: column;
-                align-items: center;
-                text-align: center;
-            }
-            
-            .collab-focus {
-                justify-content: center;
-            }
-            
-            .collab-links {
-                justify-content: center;
-            }
-            
-            .collab-stats {
-                gap: 1rem;
-            }
-            
-            .collab-stat-num {
-                font-size: 1.5rem;
-            }
-            
-            .institution-logos {
-                gap: 1.5rem;
-            }
-            
-            .institution-logos img {
-                height: 30px;
-            }
-        }
-    </style>
     <script type="application/ld+json">
-        {
+    {
         "@context": "https://schema.org",
         "@type": "Person",
-        "name": "Dr. Marco-Felipe King",
-        "jobTitle": "Lecturer in Building Engineering & Infection Transmission",
-        "affiliation": {
-            "@type": "Organization",
-            "name": "University of Leeds"
-        },
-        "url": "https://marcofelipeking.com",
-        "sameAs": [
-            "https://scholar.google.com/citations?user=avLSE_oAAAAJ&hl=en",
-            "https://x.com/MarcoFelipeKing",
-            "https://linkedin.com/in/marco-felipe-king-b6683a35"
+        "name": "Marco-Felipe King",
+        "honorificPrefix": "Dr",
+        "jobTitle": "Lecturer in Building Engineering and Infection Transmission",
+        "url": "https://marcofelipeking.com/",
+        "image": "https://marcofelipeking.com/images/og-image.jpg",
+        "email": "mailto:m.f.king@leeds.ac.uk",
+        "worksFor": { "@type": "CollegeOrUniversity", "name": "University of Leeds", "url": "https://www.leeds.ac.uk" },
+        "alumniOf": [
+            { "@type": "CollegeOrUniversity", "name": "Durham University" },
+            { "@type": "CollegeOrUniversity", "name": "University of Leeds" }
         ],
-        "knowsAbout": ["Computational Fluid Dynamics", "Infection Control", "Indoor Air Quality", "Bioaerosols", "Far-UVC Disinfection", "Airborne Transmission"],
-        "alumniOf": "University of Leeds",
+        "sameAs": [
+            "https://orcid.org/0000-0001-7010-476X",
+            "https://scholar.google.com/citations?user=avLSE_oAAAAJ",
+            "https://eps.leeds.ac.uk/civil-engineering/staff/514/dr-marco-felipe-king",
+            "https://www.linkedin.com/in/marco-felipe-king-b6683a35/",
+            "https://x.com/MarcoFelipeKing",
+            "https://www.researchgate.net/profile/Marco_Felipe_King"
+        ],
+        "knowsAbout": ["Computational Fluid Dynamics", "Infection Control", "Indoor Air Quality", "Bioaerosols", "Far-UVC Disinfection", "Airborne Transmission", "Quantitative Microbial Risk Assessment"],
         "memberOf": [
-            { "@type": "Organization", "name": "UK Indoor Environments Group", "url": "https://ukieg.org" },
-            { "@type": "Organization", "name": "Healthy Buildings Network Leeds", "url": "https://www.healthybuildingsnetwork.org" }
+            { "@type": "Organization", "name": "EPSRC Centre for Doctoral Training in Future Fluid Dynamics", "url": "https://fluid-dynamics.leeds.ac.uk" },
+            { "@type": "Organization", "name": "Water, Public Health and Environmental Engineering (WPE) Research Group", "url": "https://www.wpeleeds.org/" },
+            { "@type": "Organization", "name": "Healthy Buildings Network Leeds", "url": "https://www.healthybuildingsnetwork.org" },
+            { "@type": "Organization", "name": "UK Indoor Environments Group", "url": "https://ukieg.org" }
         ]
-        }
+    }
     </script>
 </head>
 
 <body>
-    <!-- Navigation -->
-    <nav>
-        <div class="nav-container">
-            <a href="#home" class="nav-logo">Marco-Felipe King</a>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <nav class="nav container" aria-label="Main">
+            <a href="#top" class="brand">Marco-Felipe King</a>
             <ul class="nav-links" id="navLinks">
                 <li><a href="#about">About</a></li>
-                <li><a href="#wpe">Leadership</a></li>
-                <li><a href="#media">Media</a></li>
-                <li><a href="#collaborators">Collaborators</a></li>
-                <li><a href="#team">Team</a></li>
+                <li><a href="#research">Research</a></li>
                 <li><a href="#publications">Publications</a></li>
+                <li><a href="#people">People</a></li>
                 <li><a href="#contact">Contact</a></li>
-                <li>
-                    <button class="theme-toggle" id="themeToggle"><i class="fas fa-moon"></i></button>
-                </li>
             </ul>
-            <button class="mobile-menu-btn" id="mobileMenuBtn"><i class="fas fa-bars"></i></button>
-        </div>
-    </nav>
+            <div class="nav-actions">
+                <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+                    <i class="fas fa-moon theme-icon-light" aria-hidden="true"></i>
+                    <i class="fas fa-sun theme-icon-dark" aria-hidden="true"></i>
+                </button>
+                <button class="icon-btn menu-btn" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="hero-container">
-            <div class="hero-content">
-                <h1>Dr. Marco-Felipe King</h1>
-                <p class="subtitle">Lecturer in Building Engineering &amp; Infection Transmission · Co-Director, EPSRC CDT in Future Fluid Dynamics · University of Leeds</p>
-                <p>Research at the intersection of computational fluid dynamics, indoor air quality, and infection control to create healthier built environments.</p>
-                
-                <div class="hero-stats">
-                    <div class="stat">
-                        <span class="stat-number">1910+</span>
-                        <span class="stat-label">Citations</span>
+    <main id="main">
+
+        <!-- HERO -->
+        <section class="hero" id="top" aria-labelledby="hero-name">
+            <div class="container hero-grid">
+                <div>
+                    <span class="eyebrow">University of Leeds · School of Civil Engineering</span>
+                    <h1 id="hero-name">Dr <span class="nowrap">Marco-Felipe</span> King</h1>
+                    <p class="hero-role">Lecturer in Building Engineering &amp; Infection Transmission</p>
+                    <p class="hero-lead">I combine computational fluid dynamics, laboratory aerobiology and infection-risk modelling to understand how pathogens spread indoors, and to design buildings and hospitals that keep people healthier.</p>
+
+                    <ul class="role-list">
+                        <li><i class="fas fa-graduation-cap" aria-hidden="true"></i><span>Co-Director, <a href="https://fluid-dynamics.leeds.ac.uk" target="_blank" rel="noopener">EPSRC CDT in Future Fluid Dynamics</a></span></li>
+                        <li><i class="fas fa-users" aria-hidden="true"></i><span>Director, <a href="https://www.wpeleeds.org/" target="_blank" rel="noopener">Water, Public Health &amp; Environmental Engineering</a></span></li>
+                        <li><i class="fas fa-house-medical" aria-hidden="true"></i><span>Co-Director, <a href="https://www.healthybuildingsnetwork.org" target="_blank" rel="noopener">Healthy Buildings Network Leeds</a></span></li>
+                        <li><i class="fas fa-network-wired" aria-hidden="true"></i><span>Treasurer, <a href="https://ukieg.org" target="_blank" rel="noopener">UK Indoor Environments Group</a></span></li>
+                    </ul>
+
+                    <div class="hero-actions">
+                        <a href="mailto:m.f.king@leeds.ac.uk" class="btn btn-primary"><i class="fas fa-envelope" aria-hidden="true"></i> Email me</a>
+                        <a href="cv/MFK_CV_2025.pdf" class="btn btn-outline" target="_blank" rel="noopener"><i class="fas fa-file-pdf" aria-hidden="true"></i> CV (PDF)</a>
+                        <a href="#prospective" class="btn btn-ghost"><i class="fas fa-user-graduate" aria-hidden="true"></i> PhD opportunities</a>
                     </div>
-                    <div class="stat">
-                        <span class="stat-number">23</span>
-                        <span class="stat-label">h-index</span>
-                    </div>
-                    <div class="stat">
-                        <span class="stat-number">50+</span>
-                        <span class="stat-label">Publications</span>
+
+                    <div class="hero-meta">
+                        <div>
+                            <dl class="stats">
+                                <div><dt>Citations</dt><dd>1,910+</dd></div>
+                                <div><dt>h-index</dt><dd>23</dd></div>
+                                <div><dt>Publications</dt><dd>50+</dd></div>
+                            </dl>
+                            <p class="stats-source">Source: <a href="https://scholar.google.com/citations?user=avLSE_oAAAAJ" target="_blank" rel="noopener">Google Scholar</a>, July 2026</p>
+                        </div>
+                        <ul class="profile-links">
+                            <li><a href="https://scholar.google.com/citations?user=avLSE_oAAAAJ" target="_blank" rel="noopener" aria-label="Google Scholar"><i class="fab fa-google-scholar" aria-hidden="true"></i></a></li>
+                            <li><a href="https://orcid.org/0000-0001-7010-476X" target="_blank" rel="noopener" aria-label="ORCID"><i class="fab fa-orcid" aria-hidden="true"></i></a></li>
+                            <li><a href="https://www.linkedin.com/in/marco-felipe-king-b6683a35/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a></li>
+                            <li><a href="https://x.com/MarcoFelipeKing" target="_blank" rel="noopener" aria-label="X (formerly Twitter)"><i class="fab fa-x-twitter" aria-hidden="true"></i></a></li>
+                        </ul>
                     </div>
                 </div>
-                
-                <div class="hero-buttons">
-                    <a href="#contact" class="btn btn-primary">
-                        <i class="fas fa-envelope"></i> Contact Me
-                    </a>
-                    <a href="cv/MFK_CV_2025.pdf" target="_blank" class="btn btn-secondary">
-                        <i class="fas fa-file-pdf"></i> Download CV
-                    </a>
-                    <a href="https://phd.leeds.ac.uk/project/2422-microfluidic-platforms-for-airborne-pathogen-analysis-in-a-clinical-setting" target="_blank" class="btn btn-secondary" style="border:none; color: var(--accent);">
-                        <i class="fas fa-user-graduate"></i> Latest PhD Opportunities
-                    </a>
+
+                <div class="hero-portrait">
+                    <img src="images/opt/marco-portrait.webp" width="800" height="1000" alt="Portrait of Dr Marco-Felipe King" fetchpriority="high">
                 </div>
             </div>
-            
-            <div class="hero-image">
-                <div class="hero-image-wrapper">
-                    <img src="images/marco.JPEG" alt="Dr. Marco-Felipe King" fetchpriority="high" width="400" height="400">
+        </section>
+
+        <!-- AFFILIATIONS -->
+        <div class="affiliations">
+            <div class="container affiliations-inner">
+                <span class="affiliations-label">Affiliations</span>
+                <a class="logo-tile" href="https://www.leeds.ac.uk" target="_blank" rel="noopener"><img src="images/opt/logo-leeds.webp" width="140" height="40" alt="University of Leeds"></a>
+                <a class="logo-tile" href="https://www.wpeleeds.org/" target="_blank" rel="noopener"><img src="images/wpe_logo.svg" width="83" height="40" alt="Water, Public Health &amp; Environmental Engineering, Leeds"></a>
+                <a class="logo-tile" href="https://www.healthybuildingsnetwork.org" target="_blank" rel="noopener"><img src="images/opt/logo-hbn_landscape.webp" width="123" height="40" alt="Healthy Buildings Network Leeds"></a>
+                <a class="logo-tile" href="https://ukieg.org" target="_blank" rel="noopener"><img src="images/opt/logo-ukieg.webp" width="52" height="40" alt="UK Indoor Environments Group"></a>
+            </div>
+        </div>
+
+        <!-- ABOUT + NEWS -->
+        <section class="section" id="about" aria-labelledby="about-title">
+            <div class="container about-grid">
+                <div>
+                    <div class="section-head">
+                        <span class="eyebrow">About</span>
+                        <h2 id="about-title">Engineering healthier indoor environments</h2>
+                    </div>
+                    <div class="prose">
+                        <p>I am a Lecturer in Building Engineering and Infection Transmission in the School of Civil Engineering at the University of Leeds. My research looks at how infectious diseases spread through the built environment, through the air and via surfaces, and at evidence-based engineering strategies that reduce transmission risk.</p>
+                        <p>My background is mathematical and computational, with a focus on epidemiology and environmental engineering. I work closely with the NHS and industry partners on air-cleaning technologies, including Far-UVC, and their real-world use in clinical settings. During the COVID-19 pandemic I contributed technical expertise to national scientific advisory groups on airborne transmission.</p>
+                    </div>
+                    <p class="credentials">BSc Mathematics, Durham (2008) · MSc CFD with Distinction, Leeds (2009) · PhD, Leeds (2013) · FHEA · Member, Infection Prevention Society and Healthcare Infection Society</p>
+
+                    <figure class="photo-figure">
+                        <img src="images/opt/marco-hbn-talk.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Marco-Felipe King speaking in front of a screen titled Healthy Buildings Network Leeds: hyper local to global">
+                        <figcaption>Presenting at a Healthy Buildings Network Leeds event.</figcaption>
+                    </figure>
                 </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- TRUST BAR: Logos Section -->
-    <div class="logo-strip">
-        <div class="section-container">
-            <p class="logo-text">Research affiliated with:</p>
-            <div class="logo-grid">
-                <a href="https://www.leeds.ac.uk"><img src="images/leeds_logo_black_on_white_bk.jpg" alt="University of Leeds" class="org-logo" title="University of Leeds"></a>
-                <a href="https://fluid-dynamics.leeds.ac.uk"><img src="images/leeds_logo_black_on_white_bk.jpg" alt="EPSRC CDT Future Fluid Dynamics" class="org-logo" title="EPSRC CDT in Future Fluid Dynamics" style="opacity:0.5; filter:grayscale(100%) sepia(1) hue-rotate(180deg);"></a>
-                <a href="https://www.wpeleeds.org/"><img src="images/wpe_logo.svg" alt="WPE Leeds" class="org-logo" title="Water, Public Health & Environmental Engineering"></a>
-                <a href="https://ukieg.org"><img src="images/UKIEG.png" alt="UKIEG" class="org-logo" title="UK Indoor Environments Group — Treasurer"></a>
-                <a href="https://www.healthybuildingsnetwork.org"><img src="images/hbn_landscape.png" alt="Healthy Buildings Network" class="org-logo" title="Healthy Buildings Network Leeds"></a>
-                <a href="https://hecoira.leeds.ac.uk"><img src="images/nhs_logo.png" alt="NHS" class="org-logo" title="NHS"></a>
+                <aside class="news-card" aria-labelledby="news-title">
+                    <h3 id="news-title">Latest</h3>
+                    <ul class="news-list">
+                        <li><time datetime="2026-09">Sep 2026</time><span>New paper in <em>Indoor Environments</em>: a time-resolved method for aerosol deposition using the AMPAS sampler and a LiCl tracer. <a href="#pub-higham-2026-ampas">See paper</a></span></li>
+                        <li><time datetime="2026">2026</time><span>Appointed Co-Director of the <a href="https://fluid-dynamics.leeds.ac.uk" target="_blank" rel="noopener">EPSRC CDT in Future Fluid Dynamics</a>.</span></li>
+                        <li><time datetime="2026">2026</time><span>Elected Treasurer of the <a href="https://ukieg.org" target="_blank" rel="noopener">UK Indoor Environments Group</a>.</span></li>
+                        <li><time datetime="2026-01">Jan 2026</time><span>New paper in <em>Indoor Environments</em> on how natural ventilation shapes long-range airborne transmission on a hospital ward. <a href="#pub-edwards-2026-naturalvent">See paper</a></span></li>
+                        <li><time datetime="2025-11">Nov 2025</time><span>Keynote speaker, ASHRAE UK Chapter, London.</span></li>
+                    </ul>
+                </aside>
             </div>
-        </div>
-    </div>
+        </section>
 
-    <!-- NEWS TICKER -->
-    <div class="news-banner">
-        <div class="news-container">
-            <span class="news-label">Latest:</span>
-            <div class="news-item">
-                <span class="news-date">2026</span>
-                <span>Appointed Co-Director of the <a href="https://fluid-dynamics.leeds.ac.uk" target="_blank">EPSRC CDT in Future Fluid Dynamics</a>, University of Leeds</span>
-            </div>
-            <div class="news-item">
-                <span class="news-date">2026</span>
-                <span>Elected Treasurer, <a href="https://ukieg.org" target="_blank">UK Indoor Environments Group (UKIEG)</a></span>
-            </div>
-            <div class="news-item">
-                <span class="news-date">Nov 2025</span>
-                <span>Keynote Speaker at ASHRAE UK Chapter — London</span>
-            </div>
-            <div class="news-item">
-                <span class="news-date">Sep 2025</span>
-                <span>New paper in Building &amp; Environment on Far-UVC. <a href="http://dx.doi.org/10.1016/j.buildenv.2025.112734" target="_blank">Read it here</a>.</span>
-            </div>
-        </div>
-    </div>
+        <!-- LEADERSHIP -->
+        <section class="section section-alt" id="leadership" aria-labelledby="leadership-title">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">Leadership</span>
+                    <h2 id="leadership-title">Roles &amp; service</h2>
+                </div>
+                <div class="role-grid">
+                    <article class="role-card" style="--role-color: #2b6cb0">
+                        <div class="role-card-top">
+                            <span class="role-icon"><i class="fas fa-graduation-cap" aria-hidden="true"></i></span>
+                            <div>
+                                <span class="role-title">Co-Director</span>
+                                <h3><a href="https://fluid-dynamics.leeds.ac.uk" target="_blank" rel="noopener">EPSRC CDT in Future Fluid Dynamics</a></h3>
+                            </div>
+                        </div>
+                        <p>Co-leading the University of Leeds' EPSRC-funded Centre for Doctoral Training in fluid dynamics.</p>
+                        <a class="more" href="https://fluid-dynamics.leeds.ac.uk" target="_blank" rel="noopener">Visit the CDT <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
 
-    <!-- About Section -->
-    <section class="about" id="about">
-        <div class="section-container">
-            <div class="section-header">
-                <h2>About Me</h2>
-                <div class="section-divider"></div>
-            </div>
-            
-            <div class="about-grid">
-                <div class="about-content">
-                    <p>I am a Lecturer in Building Engineering and Infection Transmission at the School of Civil Engineering, University of Leeds. My research focuses on understanding how infectious diseases spread through the built environment via air and surfaces, and on developing evidence-based strategies to reduce transmission risks.</p>
-                    <p>My background is mathematical and computational, with a focus on epidemiology and environmental engineering. I work closely with industry partners on air cleaning technology and its real-world implementation across NHS settings.</p>
-                    
-                    <!-- HBN CARD -->
-                    <div class="hbn-card">
-                        <h4><i class="fas fa-hospital-alt" style="color:#27ae60;"></i> Healthy Buildings Network Leeds</h4>
-                        <span class="hbn-card-role">Co-Director</span>
-                        <p>HBN Leeds brings together academia and industry around healthier built environments. Partner networks:
+                    <article class="role-card" style="--role-color: #5a74b8">
+                        <div class="role-card-top">
+                            <span class="role-icon"><i class="fas fa-users" aria-hidden="true"></i></span>
+                            <div>
+                                <span class="role-title">Director · since 2023</span>
+                                <h3><a href="https://www.wpeleeds.org/" target="_blank" rel="noopener">Water, Public Health &amp; Environmental Engineering</a></h3>
+                            </div>
+                        </div>
+                        <p>Directing one of the UK's leading environmental engineering research groups, spanning indoor air, bioresources, public health, sanitation and water.</p>
+                        <a class="more" href="https://www.wpeleeds.org/" target="_blank" rel="noopener">Explore WPE <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
+
+                    <article class="role-card" style="--role-color: #27935c">
+                        <div class="role-card-top">
+                            <span class="role-icon"><i class="fas fa-house-medical" aria-hidden="true"></i></span>
+                            <div>
+                                <span class="role-title">Co-Director</span>
+                                <h3><a href="https://www.healthybuildingsnetwork.org" target="_blank" rel="noopener">Healthy Buildings Network Leeds</a></h3>
+                            </div>
+                        </div>
+                        <p>Bringing academia and industry together around healthier built environments.</p>
+                        <p class="partners">Partner networks:
                             <a href="https://hestia-network.org" target="_blank" rel="noopener">HESTIA</a>,
                             <a href="https://www.air-hub.org.uk" target="_blank" rel="noopener">AirHub</a>,
                             <a href="https://www.breathe-in.co.uk" target="_blank" rel="noopener">BreatheIn</a>,
@@ -1607,1352 +244,432 @@
                             <a href="https://chili.ac.uk" target="_blank" rel="noopener">CHILI</a>,
                             <a href="https://ukieg.org" target="_blank" rel="noopener">UKIEG</a>.
                         </p>
-                        <a href="https://www.healthybuildingsnetwork.org/blog/interview_marco.html" target="_blank" class="hbn-link">
-                            Read Interview <i class="fas fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-                
-                <div class="about-sidebar">
-                    <!-- Key Roles Sidebar -->
-                    <div class="highlight-item" style="display:flex; gap:1rem; margin-bottom:1.5rem;">
-                        <i class="fas fa-graduation-cap" style="color:var(--accent); font-size:1.5rem;"></i>
-                        <div><h4><a href="https://fluid-dynamics.leeds.ac.uk" target="_blank" rel="noopener" style="color:var(--text); text-decoration:none;">CDT Co-Director</a></h4><p style="font-size:0.9rem; color:var(--text-muted);">EPSRC Future Fluid Dynamics</p></div>
-                    </div>
-                    <div class="highlight-item" style="display:flex; gap:1rem; margin-bottom:1.5rem;">
-                        <i class="fas fa-users" style="color:var(--accent); font-size:1.5rem;"></i>
-                        <div><h4>WPE Director</h4><p style="font-size:0.9rem; color:var(--text-muted);">Water, Public Health &amp; Env. Eng.</p></div>
-                    </div>
-                    <div class="highlight-item" style="display:flex; gap:1rem; margin-bottom:1.5rem;">
-                        <i class="fas fa-heart" style="color:var(--accent); font-size:1.5rem;"></i>
-                        <div><h4><a href="https://www.healthybuildingsnetwork.org" target="_blank" rel="noopener" style="color:var(--text); text-decoration:none;">HBN Co-Director</a></h4><p style="font-size:0.9rem; color:var(--text-muted);">Healthy Buildings Network</p></div>
-                    </div>
-                    <div class="highlight-item" style="display:flex; gap:1rem; margin-bottom:1.5rem;">
-                        <i class="fas fa-network-wired" style="color:var(--accent); font-size:1.5rem;"></i>
-                        <div><h4><a href="https://ukieg.org" target="_blank" rel="noopener" style="color:var(--text); text-decoration:none;">UKIEG Treasurer</a></h4><p style="font-size:0.9rem; color:var(--text-muted);">UK Indoor Environments Group</p></div>
-                    </div>
-                    <div class="highlight-item" style="display:flex; gap:1rem; margin-bottom:1.5rem;">
-                        <i class="fas fa-award" style="color:var(--accent); font-size:1.5rem;"></i>
-                        <div><h4>FHEA</h4><p style="font-size:0.9rem; color:var(--text-muted);">Fellow of HE Academy</p></div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- WPE LEADERSHIP SECTION -->
-    <section class="wpe-section" id="wpe">
-        <div class="wpe-bg-pattern"></div>
-        
-        <div class="section-container">
-            
-            <!-- Header with Role Highlight -->
-            <div class="wpe-header">
-                <span class="wpe-label">Academic Leadership</span>
-                <h2>Water, Public Health & Environmental Engineering</h2>
-                <p>One of the UK's leading research groups in environmental engineering, based in the School of Civil Engineering at the University of Leeds.</p>
-            </div>
-
-            <!-- Director Card - Personal highlight -->
-            <div class="wpe-director-card">
-                <div class="director-badge">
-                    <i class="fas fa-user-tie"></i>
-                </div>
-                <div class="director-info">
-                    <span class="director-role">Research Group Director</span>
-                    <p>Leading strategic vision, fostering interdisciplinary collaboration, and mentoring the next generation of environmental engineers.</p>
-                </div>
-                <div class="director-since">
-                    <span class="since-label">Director since</span>
-                    <span class="since-year">2023</span>
-                </div>
-            </div>
-
-            <!-- Stats -->
-            <div class="wpe-stats">
-                <div class="wpe-stat">
-                    <div class="wpe-stat-icon">
-                        <i class="fas fa-users"></i>
-                    </div>
-                    <div class="wpe-stat-content">
-                        <span class="wpe-stat-num">15</span>
-                        <span class="wpe-stat-label">Academic Staff</span>
-                    </div>
-                </div>
-                <div class="wpe-stat">
-                    <div class="wpe-stat-icon">
-                        <i class="fas fa-user-graduate"></i>
-                    </div>
-                    <div class="wpe-stat-content">
-                        <span class="wpe-stat-num">50+</span>
-                        <span class="wpe-stat-label">PhD Researchers</span>
-                    </div>
-                </div>
-                <div class="wpe-stat">
-                    <div class="wpe-stat-icon">
-                        <i class="fas fa-flask"></i>
-                    </div>
-                    <div class="wpe-stat-content">
-                        <span class="wpe-stat-num">£10M+</span>
-                        <span class="wpe-stat-label">Active Grants</span>
-                    </div>
-                </div>
-                <div class="wpe-stat">
-                    <div class="wpe-stat-icon">
-                        <i class="fas fa-calendar"></i>
-                    </div>
-                    <div class="wpe-stat-content">
-                        <span class="wpe-stat-num">2003</span>
-                        <span class="wpe-stat-label">Established</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Research Themes -->
-            <div class="wpe-themes">
-                <h3 class="wpe-themes-title">Research Themes</h3>
-                <div class="wpe-grid">
-                    <div class="wpe-card" data-topic="air">
-                        <div class="wpe-card-icon">
-                            <i class="fas fa-wind"></i>
-                        </div>
-                        <h4>Indoor Air</h4>
-                        <p>Pollutants, ventilation systems, and health impacts of indoor environments.</p>
-                        <span class="wpe-card-tag">Your Primary Theme</span>
-                    </div>
-                    <div class="wpe-card" data-topic="biores">
-                        <div class="wpe-card-icon">
-                            <i class="fas fa-recycle"></i>
-                        </div>
-                        <h4>BioResources</h4>
-                        <p>Sustainable technologies for resource recovery and circular economy.</p>
-                    </div>
-                    <div class="wpe-card" data-topic="health">
-                        <div class="wpe-card-icon">
-                            <i class="fas fa-heartbeat"></i>
-                        </div>
-                        <h4>Public Health</h4>
-                        <p>Environmental health challenges with evidence-based solutions.</p>
-                    </div>
-                    <div class="wpe-card" data-topic="sanitation">
-                        <div class="wpe-card-icon">
-                            <i class="fas fa-toilet"></i>
-                        </div>
-                        <h4>Sanitation</h4>
-                        <p>Sustainable sanitation systems for improved global health outcomes.</p>
-                    </div>
-                    <div class="wpe-card" data-topic="water">
-                        <div class="wpe-card-icon">
-                            <i class="fas fa-water"></i>
-                        </div>
-                        <h4>Water</h4>
-                        <p>Water pathways and engineering solutions for global challenges.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- CTA -->
-            <div class="wpe-cta">
-                <a href="https://wpeleeds.org" target="_blank" class="btn-wpe">
-                    <span>Explore WPE Research Group</span>
-                    <i class="fas fa-arrow-right"></i>
-                </a>
-            </div>
-
-        </div>
-    </section>
-    <!-- MEDIA / CFD VIDEOS SECTION -->
-    <section id="media">
-        <div class="section-container">
-            <div class="section-header">
-                <h2>Research in Motion</h2>
-                <p>Visualising invisible risks through Computational Fluid Dynamics (CFD)</p>
-                <div class="section-divider"></div>
-            </div>
-
-            <div class="media-grid">
-                <!-- Video 1 -->
-                <div class="video-card">
-                    <div class="video-wrapper">
-                        <!-- Replace with your actual YouTube ID -->
-                        <iframe src="https://www.youtube.com/embed/aMNfqDXwF-Y" title="Hospital Ward Airflow" allowfullscreen loading="lazy"></iframe>
-                    </div>
-                    <div class="video-caption">
-                        <h3><i class="fas fa-wind"></i> Hospital Ward Airflow</h3>
-                        <p>High-fidelity simulation of particle dispersion from a cough in a four-bed hospital ward for demonstration purposes.</p>
-                        
-                    </div>
-                </div>
-                
-                <!-- Video 2 -->
-                <div class="video-card">
-                    <div class="video-wrapper">
-                        <iframe src="https://www.youtube.com/embed/VkKM9rOdays" title="Natural Ventilation" allowfullscreen loading="lazy"></iframe>
-                    </div>
-                    <div class="video-caption">
-                        <h3><i class="fas fa-wind"></i> Smoke Tracer</h3>
-                        <p>Visualising the movement of air in a 6-bed Nightingale ward.</p>
-                    </div>
-                </div>
-                <!-- Video 3 -->
-                <div class="video-card">
-                    <div class="video-wrapper">
-                        <iframe src="https://www.youtube.com/embed/lLXdHS4rG5s?si=hMq1RJzWEnG46VrT" title="Airflow Around Cubes" allowfullscreen loading="lazy"></iframe>
-                    </div>
-                    <div class="video-caption">
-                        <h3><i class="fas fa-computer"></i> Lattice-Boltzmann Method</h3>
-                        <p>Lattice-Boltzmann simulations of airflow around obstacles on GPU.</p>
-                    </div>
-                </div>
-                <!-- Image 3 -->
-                <div class="video-card">
-                    <div class="video-wrapper">
-                        <img src="images/research/BRIDGEWATER_PLACE_Leeds_1.jpeg" alt="CFD simulation of airflow around Bridgewater Place high-rise building in Leeds, showing streamlines coloured by velocity magnitude" loading="lazy" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; border:0;">
-                    </div>
-                    <div class="video-caption">
-                        <h3><i class="fas fa-city"></i> Computational Fluid Dynamics in the Urban Environment</h3>
-                        <p>CFD of airflow around a high-rise building showing streamlines coloured by velocity magnitude and velocity contours.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-<!-- COLLABORATORS SECTION -->
-<section class="collaborators-section" id="collaborators">
-    <div class="section-container">
-        <div class="section-header">
-            <h2>Research Collaborators</h2>
-            <p>Building healthier environments through interdisciplinary partnerships</p>
-            <div class="section-divider"></div>
-        </div>
-
-        <!-- Stats Bar
-        <div class="collab-stats">
-            <div class="collab-stat">
-                <span class="collab-stat-num">60+</span>
-                <span class="collab-stat-label">Collaborators</span>
-            </div>
-            <div class="collab-stat">
-                <span class="collab-stat-num">40+</span>
-                <span class="collab-stat-label">Joint Papers</span>
-            </div>
-            <div class="collab-stat">
-                <span class="collab-stat-num">15+</span>
-                <span class="collab-stat-label">Institutions</span>
-            </div>
-            <div class="collab-stat">
-                <span class="collab-stat-num">8</span>
-                <span class="collab-stat-label">Countries</span>
-            </div>
-        </div>
-         -->
-
-        <!-- Featured Collaborators Grid -->
-        <div class="collab-grid">
-
-            <!-- Collaborator 1 -->
-            <div class="collab-card">
-                <div class="collab-photo">
-                    <img src="images/collaborators/cath.jpeg" alt="Prof. Catherine Noakes" loading="lazy">
-                </div>
-                <div class="collab-info">
-                    <h3 class="collab-name">Prof. Catherine Noakes</h3>
-                    <p class="collab-role">Professor of Environmental Engineering for Buildigs</p>
-                    <p class="collab-institution">
-                        <i class="fas fa-university"></i> University of Leeds
-                    </p>
-                    <div class="collab-focus">
-                        <span class="focus-tag">CFD</span>
-                        <span class="focus-tag">Infection Control</span>
-                        <span class="focus-tag">Ventilation</span>
-                        <span class="focus-tag">Building Performance</span>
-                    </div>
-                    <div class="collab-meta">
-                        <span class="joint-papers">
-                            <i class="fas fa-file-alt"></i> 25+ joint papers
-                        </span>
-                    </div>
-                    <div class="collab-links">
-                        <a href="https://scholar.google.com/citations?user=aclEEm8AAAAJ&hl=en" target="_blank" title="Google Scholar">
-                            <i class="fas fa-graduation-cap"></i>
-                        </a>
-                        <a href="https://eps.leeds.ac.uk/civil-engineering/staff/169/professor-catherine-noakes" target="_blank" title="University Profile">
-                            <i class="fas fa-user"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Collaborator 2 -->
-            <div class="collab-card">
-                <div class="collab-photo">
-                    <img src="images/collaborators/andy.jpeg" alt="Prof. Andrew Sleigh" loading="lazy">
-                </div>
-                <div class="collab-info">
-                    <h3 class="collab-name">Prof. Andrew Sleigh</h3>
-                    <p class="collab-role">Professor of Fluid Dynamics</p>
-                    <p class="collab-institution">
-                        <i class="fas fa-university"></i> University of Leeds
-                    </p>
-                    <div class="collab-focus">
-                        <span class="focus-tag">CFD</span>
-                        <span class="focus-tag">Lattice Boltzmann</span>
-                    </div>
-                    <div class="collab-meta">
-                        <span class="joint-papers">
-                            <i class="fas fa-file-alt"></i> 18 joint papers
-                        </span>
-                    </div>
-                    <div class="collab-links"></div>
-                </div>
-            </div>
-
-            <!-- Collaborator 3 -->
-            <div class="collab-card">
-                <div class="collab-photo">
-                    <img src="images/collaborators/martin.jpeg" alt="Prof. Martín López García" loading="lazy">
-                </div>
-                <div class="collab-info">
-                    <h3 class="collab-name">Prof. Martín López García</h3>
-                    <p class="collab-role">Professor of Mathemtical Biology</p>
-                    <p class="collab-institution">
-                        <i class="fas fa-university"></i> University of Leeds
-                    </p>
-                    <div class="collab-focus">
-                        <span class="focus-tag">Epidemiology</span>
-                        <span class="focus-tag">Quantitative Microbiobal Risk Assessment</span>
-                        <span class="focus-tag">Bayesian inference</span>
-                    </div>
-                    <div class="collab-meta">
-                        <span class="joint-papers">
-                            <i class="fas fa-file-alt"></i> 15 joint papers
-                        </span>
-                    </div>
-                    <div class="collab-links">
-                        <a href="https://scholar.google.com/citations?user=zqaTyfsAAAAJ&hl=es" target="_blank" title="Google Scholar">
-                            <i class="fas fa-graduation-cap"></i>
-                        </a>
-                        <a href="https://matml.github.io" target="_blank" title="University Profile">
-                            <i class="fas fa-user"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Collaborator 4 -->
-            <div class="collab-card">
-                <div class="collab-photo">
-                    <img src="images/collaborators/amanda.jpeg" alt="Assistant Prof. Amanda Wilson" loading="lazy">
-                </div>
-                <div class="collab-info">
-                    <h3 class="collab-name">Assistant Prof. Amanda Wilson</h3>
-                    <p class="collab-role">Professor of Medical Engineering</p>
-                    <p class="collab-institution">
-                        <i class="fas fa-university"></i> University of Arizona
-                    </p>
-                    <div class="collab-focus">
-                        <span class="focus-tag">Risk trade-off analysis</span>
-                        <span class="focus-tag">Surface Infection Transmission</span>
-                        <span class="focus-tag">QMRA</span>
-                    </div>
-                    <div class="collab-meta">
-                        <span class="joint-papers">
-                            <i class="fas fa-file-alt"></i> 12 joint papers
-                        </span>
-                    </div>
-                    <div class="collab-links">
-                        <a href="https://scholar.google.com/citations?user=doq2fwEAAAAJ&hl=en" target="_blank" title="Google Scholar">
-                            <i class="fas fa-graduation-cap"></i>
-                        </a>
-                        <a href="https://publichealth.arizona.edu/directory/amanda-wilson" target="_blank" title="University Profile">
-                            <i class="fas fa-user"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Collaborator 5 -->
-            <div class="collab-card">
-                <div class="collab-photo">
-                    <img src="images/collaborators/janet.jpeg" alt="Prof. Janet Barlow" loading="lazy">
-                </div>
-                <div class="collab-info">
-                    <h3 class="collab-name">Prof. Janet Barlow</h3>
-                    <p class="collab-role">Professor of Environmental Physics</p>
-                    <p class="collab-institution">
-                        <i class="fas fa-university"></i> University of Reading
-                    </p>
-                    <div class="collab-focus">
-                        <span class="focus-tag">Atmospheric Physics</span>
-                        <span class="focus-tag">Measurement</span>
-                    </div>
-                    <div class="collab-meta">
-                        <span class="joint-papers">
-                            <i class="fas fa-file-alt"></i> 8 joint papers
-                        </span>
-                    </div>
-                    <div class="collab-links">
-                        <a href="https://www.linkedin.com/in/janet-f-barlow-ab636512" target="_blank" title="Google Scholar">
-                            <i class="fas fa-graduation-cap"></i>
-                        </a>
-                        <a href="https://research.reading.ac.uk/meteorology/people/janet-barlow/" target="_blank" title="University Profile">
-                            <i class="fas fa-user"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Collaborator 6 -->
-            <div class="collab-card">
-                <div class="collab-photo">
-                    <img src="images/collaborators/amir.jpg" alt="Dr. Amirul Khan" loading="lazy">
-                </div>
-                <div class="collab-info">
-                    <h3 class="collab-name">Dr. Amirul Khan</h3>
-                    <p class="collab-role">Lecturer in Fluid Dynamics</p>
-                    <p class="collab-institution">
-                        <i class="fas fa-university"></i> University of Leeds
-                    </p>
-                    <div class="collab-focus">
-                        <span class="focus-tag">Computational Fluid Dynamics</span>
-                        <span class="focus-tag">Lattice-Boltzmann Method</span>
-                        <span class="focus-tag">Indoor and Outdoor Airlfow Prediction</span>
-                    </div>
-                    <div class="collab-meta">
-                        <span class="joint-papers">
-                            <i class="fas fa-file-alt"></i> 15 joint papers
-                        </span>
-                    </div>
-                    <div class="collab-links">
-                        <a href="https://scholar.google.co.uk/citations?user=rxdfxo4AAAAJ&hl=en" target="_blank" title="Google Scholar">
-                            <i class="fas fa-graduation-cap"></i>
-                        </a>
-                        <a href="https://eps.leeds.ac.uk/civil-engineering/staff/502/dr-amirul-khan" target="_blank" title="University Profile">
-                            <i class="fas fa-user"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>            
-
-            <!-- Collaborator 7 -->
-            <div class="collab-card">
-                <div class="collab-photo">
-                    <img src="images/collaborators/chuck.jpeg" alt="Prof. Chuck Gerba" loading="lazy">
-                </div>
-                <div class="collab-info">
-                    <h3 class="collab-name">Prof. Chuck Gerba</h3>
-                    <p class="collab-role">Infectious Disease Transmission</p>
-                    <p class="collab-institution">
-                        <i class="fas fa-university"></i> University of Arizona
-                    </p>
-                    <div class="collab-focus">
-                        <span class="focus-tag">Infectious Disease Transmission</span>
-                        <span class="focus-tag">Airborne Risk</span>
-                        <span class="focus-tag">Hand Hygiene and Surface Cleaning</span>
-                    </div>
-                    <div class="collab-meta">
-                        <span class="joint-papers">
-                            <i class="fas fa-file-alt"></i> 5 joint papers
-                        </span>
-                    </div>
-                    <div class="collab-links">
-                        <a href="https://scholar.google.com/citations?user=NS3FsgsAAAAJ&hl=en" target="_blank" title="Google Scholar">
-                            <i class="fas fa-graduation-cap"></i>
-                        </a>
-                        <a href="https://west.arizona.edu/person/charles-gerba" target="_blank" title="University Profile">
-                            <i class="fas fa-user"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Collaborator 8 -->
-            <div class="collab-card">
-                <div class="collab-photo">
-                    <img src="images/collaborators/stephanie.jpeg" alt="Prof. Stephanie Dancer" loading="lazy">
-                </div>
-                <div class="collab-info">
-                    <h3 class="collab-name">Prof. Stephanie Dancer</h3>
-                    <p class="collab-role">Clinical Microbiology</p>
-                    <p class="collab-institution">
-                        <i class="fas fa-university"></i> Edinburgh Napier University
-                    </p>
-                    <div class="collab-focus">
-                        <span class="focus-tag">Infectious Disease Transmission</span>
-                        <span class="focus-tag">Airborne Risk</span>
-                        <span class="focus-tag">Hand Hygiene and Surface Cleaning</span>
-                    </div>
-                    <div class="collab-meta">
-                        <span class="joint-papers">
-                            <i class="fas fa-file-alt"></i> 5 joint papers
-                        </span>
-                    </div>
-                    <div class="collab-links">
-                        <a href="https://scholar.google.com/citations?user=hv587NEAAAAJ&hl=en" target="_blank" title="Google Scholar">
-                            <i class="fas fa-graduation-cap"></i>
-                        </a>
-                        <a href="https://napier-repository.worktribe.com/person/124327/prof-stephanie-dancer" target="_blank" title="University Profile">
-                            <i class="fas fa-user"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Collaborator 9 -->
-            <div class="collab-card">
-                <div class="collab-photo">
-                    <img src="images/collaborators/nan.jpeg" alt="Dr. Nan Zhang" loading="lazy">
-                </div>
-                <div class="collab-info">
-                    <h3 class="collab-name">Dr. Nan Zhang</h3>
-                    <p class="collab-role">Infection Prevention Teams</p>
-                    <p class="collab-institution">
-                        <i class="fas fa-university"></i> Beijing University of Technology
-                    </p>
-                    <div class="collab-focus">
-                        <span class="focus-tag">Infectious Disease Transmission</span>
-                        <span class="focus-tag">Risk Analysis</span>
-                        <span class="focus-tag">Surface Contact Modelling</span>
-                    </div>
-                    <div class="collab-meta">
-                        <span class="joint-papers">
-                            <i class="fas fa-file-alt"></i> 10 joint papers
-                        </span>
-                    </div>
-                    <div class="collab-links">
-                        <a href="https://scholar.google.com/citations?user=aclEEm8AAAAJ&hl=en" target="_blank" title="Google Scholar">
-                            <i class="fas fa-graduation-cap"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-
-
-        <!-- Research Themes-->
-        <div class="themes-section">
-            <h3>Research Themes</h3>
-            <div class="theme-clusters">
-                <div class="theme-card" style="--theme-color: #4ECDC4">
-                    <div class="theme-icon"><i class="fas fa-virus"></i></div>
-                    <div class="theme-title">Infection Control</div>
-                    <div class="theme-keywords">COVID-19 · Bioaerosols · SARS-CoV-2</div>
-                    <!--<div class="theme-count">25 papers</div>-->
-                </div>
-                <div class="theme-card" style="--theme-color: #FF6B6B">
-                    <div class="theme-icon"><i class="fas fa-hospital"></i></div>
-                    <div class="theme-title">Hospital Environments</div>
-                    <div class="theme-keywords">Ventilation · Indoor Air · Surfaces</div>
-                    <!--<div class="theme-count">18 papers</div>-->
-                </div>
-                <div class="theme-card" style="--theme-color: #95E1D3">
-                    <div class="theme-icon"><i class="fas fa-wind"></i></div>
-                    <div class="theme-title">Computational Fluid Dynamics</div>
-                    <div class="theme-keywords">CFD · Lattice Boltzmann · Urban Flow</div>
-                    <!--<div class="theme-count">22 papers</div>-->
-                </div>
-                <div class="theme-card" style="--theme-color: #FFD93D">
-                    <div class="theme-icon"><i class="fas fa-shield-alt"></i></div>
-                    <div class="theme-title">Prevention & Mitigation</div>
-                    <div class="theme-keywords">Masks · Hand Hygiene · Risk Assessment</div>
-                    <!--<div class="theme-count">15 papers</div>-->
-                </div>
-            </div>
-        </div>
-
-    </div>
-</section>
-
-    <!-- TEAM SECTION -->
-    <section class="team-section" id="team">
-        <div class="section-container">
-            <div class="section-header">
-                <h2>PhD Research Group</h2>
-                <p>Mentoring the next generation of engineers and scientists</p>
-                <div class="section-divider"></div>
-            </div>
-
-            <div class="team-grid">
-                <!-- Student 1 -->
-                <div class="team-member">
-                    <!-- Use images/student1.jpg -->
-                    <img src="images/researchers/xiaoxuan.jpg" alt="Xiaoxuan Qin" class="member-photo" loading="lazy">
-                    <h3 class="member-name">Xiaoxuan Qin</h3>
-                    <p class="member-topic">PhD Candidate</p>
-                    <p class="member-bio">Quantitative Microbial Risk Assessment techniques for fomite transmission.</p>
-                </div>
-                <!-- Student 2 -->
-                <div class="team-member">
-                    <img src="images/researchers/anushi.jpg" alt="Anushi Khandare" class="member-photo" loading="lazy">
-                    <h3 class="member-name">Anushi Khandare</h3>
-                    <p class="member-topic">PhD Candidate</p>
-                    <p class="member-bio">Evaluating the effect of air air cleaning devices in hospital air and surface microbial samples.</p>
-                </div>
-                <!-- Student 3 -->
-                <div class="team-member">
-                    <img src="images/researchers/danny.jpg" alt="Danny Blundell" class="member-photo" loading="lazy">
-                    <h3 class="member-name">Danny Blundell</h3>
-                    <p class="member-topic">PhD Candidate</p>
-                    <p class="member-bio">Distribution of microbial pathogens in aerosols and the implications for airborne transmission.</p>
-                </div>
-                <!-- Student 4 -->
-                <div class="team-member">
-                    <img src="images/researchers/becky.jpeg" alt="Rebecca Sale" class="member-photo" loading="lazy">
-                    <h3 class="member-name">Rebecca Sale</h3>
-                    <p class="member-topic">PhD Candidate</p>
-                    <p class="member-bio">Managing at home in times of crisis: how climate, COVID-19 and cost of living crises intersect in everyday life.</p>
-                </div>
-                <!-- Student 5 -->
-                <div class="team-member">
-                    <img src="images/researchers/ciara.jpg" alt="Ciara Higham" class="member-photo" loading="lazy">
-                    <h3 class="member-name">Dr. Ciara Higham</h3>
-                    <p class="member-topic">PDRA University of Sheffield</p>
-                    <p class="member-bio">Characterising a time-dependent automatic microorganisms sampler: AMPAS</p>
-                </div>
-            </div>
-            <div class="team-grid">
-                <!-- Student 1 -->
-                <div class="team-member">
-                    <!-- Use images/student1.jpg -->
-                    <img src="images/researchers/bushra.png" alt="Bushra Hasan" class="member-photo" loading="lazy">
-                    <h3 class="member-name">Dr. Bushra Hasan</h3>
-                    <p class="member-topic">Bolton City Council</p>
-                    <p class="member-bio">Investigating the influence of user behaviours and toilet design on SARS-CoV-2 exposure in shared sanitation facilities.</p>
-                </div>
-                <!-- Student 2 -->
-                <div class="team-member">
-                    <img src="images/researchers/jemma.jpg" alt="Jemma Phillips" class="member-photo" loading="lazy">
-                    <h3 class="member-name">Dr. Jemma Phillips</h3>
-                    <p class="member-topic">Lecturer</p>
-                    <p class="member-bio">Characterising gastrointestinal pathogen exposure from distal and proximal sources in New Delhi.</p>
-                </div>
-                <!-- Student 3 -->
-                <div class="team-member">
-                    <img src="images/researchers/alex.jpg" alt="Alexander Edwards" class="member-photo" loading="lazy">
-                    <h3 class="member-name">Dr. Alexander Edwards</h3>
-                    <p class="member-topic">Lecturer University of Bristol</p>
-                    <p class="member-bio">Evaluating infection risk in hospital multi-bed wards using Wells-Riley.</p>
-                </div>
-                <!-- Student 4 -->
-                <div class="team-member">
-                    <img src="images/researchers/waseem.jpg" alt="Waseem Hiwar" class="member-photo" loading="lazy">
-                    <h3 class="member-name">Dr. Waseem Hiwar</h3>
-                    <p class="member-topic">PDRA University of Leeds</p>
-                    <p class="member-bio">Characterisation of bioaerosols in hospital patient wards.</p>
-                </div>
-                <!-- Student 5 -->
-                <div class="team-member">
-                    <img src="images/researchers/yoonhee.jpg" alt="Yoonhee Jung" class="member-photo" loading="lazy">
-                    <h3 class="member-name">Yoonhee Jung</h3>
-                    <p class="member-topic">PhD University of Arizona</p>
-                    <p class="member-bio">Risk-risk tradeoffs and risk-perception study associated with cleaning and disinfection (C&D) using “green” products.</p>
-                </div>
-            </div>
-        </div>
-                <!-- Student FAQ Accordion -->
-        <div class="faq-container" style="max-width: 800px; margin: 3rem auto 0;">
-            <h3 style="text-align:center; margin-bottom:1.5rem; color:var(--primary);">Information for Prospective PhDs</h3>
-            
-            <div class="faq-item">
-                <button class="faq-question">
-                    <span>Are you currently accepting PhD students?</span>
-                    <i class="fas fa-chevron-down"></i>
-                </button>
-                <div class="faq-answer">
-                    <p>Yes, I am looking for motivated students for the 2025/26 academic year. I am particularly interested in candidates with backgrounds in Fluid Dynamics, Applied Mathematics, or Civil Engineering.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question">
-                    <span>What technical skills do I need?</span>
-                    <i class="fas fa-chevron-down"></i>
-                </button>
-                <div class="faq-answer">
-                    <p>My research is computationally intensive. Experience with CFD (OpenFOAM, Ansys) or programming (Python, C++, Matlab) is highly desirable. However, I also supervise experimental projects where lab skills are prioritised.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question">
-                    <span>Is funding available?</span>
-                    <i class="fas fa-chevron-down"></i>
-                </button>
-                <div class="faq-answer">
-                    <p>Funding is competitive. I support applications for EPSRC DTP scholarships and University of Leeds research scholarships. If you have self-funding or government sponsorship, please state this clearly in your initial email.</p>
-                </div>
-            </div>
-        </div>
-
-        <style>
-            .faq-item { border-bottom: 1px solid var(--border); }
-            .faq-question { width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 1rem 0; background: none; border: none; font-size: 1rem; font-weight: 600; color: var(--text); cursor: pointer; text-align: left; }
-            .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; color: var(--text-light); font-size: 0.95rem; }
-            .faq-item.active .faq-answer { max-height: 200px; padding-bottom: 1rem; }
-            .faq-item.active i { transform: rotate(180deg); }
-        </style>
-
-        <script>
-            document.querySelectorAll('.faq-question').forEach(button => {
-                button.addEventListener('click', () => {
-                    const item = button.parentElement;
-                    item.classList.toggle('active');
-                });
-            });
-        </script>
-    </section>
-
-    <!-- PUBLICATIONS SECTION -->
-    <section class="publications-section" id="publications">
-        <div class="section-container">
-            <div class="section-header">
-                <h2>Selected Publications</h2>
-                <p>Key peer-reviewed research outputs — 
-                    <a href="https://scholar.google.com/citations?user=avLSE_oAAAAJ&hl=es" target="_blank" style="color: var(--accent);">
-                        view full list on Google Scholar
-                    </a>
-                </p>
-                <div class="section-divider"></div>
-            </div>
-
-            <!-- Controls: populated by JS -->
-            <div class="pub-controls">
-                <div class="pub-search">
-                    <i class="fas fa-search"></i>
-                    <input type="text" id="pubSearch" placeholder="Search publications...">
-                </div>
-                <div class="pub-filters" id="pubFilters">
-                    <!-- Filter buttons inserted here by JS -->
-                </div>
-            </div>
-
-            <!-- Loading state -->
-            <div id="pubLoading" class="pub-loading">
-                <i class="fas fa-spinner fa-spin"></i> Loading publications...
-            </div>
-
-            <!-- Publications list: populated by JS -->
-            <div class="pub-list" id="pubList"></div>
-
-            <!-- Footer -->
-            <div class="pub-footer">
-                <p class="pub-updated" id="pubUpdated"></p>
-                <a href="https://scholar.google.com/citations?user=avLSE_oAAAAJ&hl=es" target="_blank" class="btn btn-primary">
-                    <i class="fas fa-graduation-cap"></i> View All Publications
-                </a>
-            </div>
-        </div>
-    </section>
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-        <div class="section-container">
-            <div class="section-header">
-                <h2>Get in Touch</h2>
-                <p>Interested in collaboration, supervision, or just want to chat about healthy buildings?</p>
-                <div class="section-divider" style="background: rgba(255,255,255,0.5);"></div>
-            </div>
-            <div style="display:flex; justify-content:center; gap:2rem; flex-wrap:wrap;">
-                <div class="contact-card">
-                    <i class="fas fa-envelope" style="font-size:2rem; margin-bottom:1rem;"></i>
-                    <h3>Email</h3>
-                    <a href="mailto:m.f.king@leeds.ac.uk" style="color:white;">m.f.king@leeds.ac.uk</a>
-                </div>
-                <div class="contact-card">
-                    <i class="fas fa-map-marker-alt" style="font-size:2rem; margin-bottom:1rem;"></i>
-                    <h3>Office</h3>
-                    <p>School of Civil Engineering<br>University of Leeds</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <div class="footer-social" style="display:flex; justify-content:center; margin-bottom:1rem;">
-            <a href="https://scholar.google.com/citations?user=avLSE_oAAAAJ&hl=es"><i class="fas fa-graduation-cap"></i></a>
-            <a href="https://x.com/MarcoFelipeKing" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
-            <a href="https://linkedin.com/in/marco-felipe-king-b6683a35"><i class="fab fa-linkedin-in"></i></a>
-        </div>
-        <!-- Media Kit Mini-Section -->
-        <div style="background: var(--bg-card); border-top: 1px solid var(--border); padding: 2rem 0; margin-top: 4rem;">
-            <div class="section-container" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:2rem;">
-                <div>
-                    <h4 style="color:var(--primary); margin-bottom:0.5rem;">Media & Event Organisers</h4>
-                    <p style="font-size:0.9rem; color:var(--text-muted);">Need materials for a conference programme or press release?</p>
-                </div>
-                <div style="display:flex; gap:1rem;">
-                    <a href="images/MFK_2025.jpg" download class="btn btn-secondary" style="font-size:0.85rem; padding: 0.5rem 1rem;">
-                        <i class="fas fa-camera"></i> High-Res Photo
-                    </a>
-                    <a href="assets/bio/bio_text.txt" download class="btn btn-secondary" style="font-size:0.85rem; padding: 0.5rem 1rem;">
-                        <i class="fas fa-file-alt"></i> Short Bio (TXT)
-                    </a>
-                </div>
-            </div>
-        </div>
-        <p style="color:var(--text-muted); font-size:0.9rem;">© 2026 Dr. Marco-Felipe King.</p>
-    </footer>
-
-    <!-- JS Logic -->
-<script>
-    // --- 1. GLOBAL VARIABLES & THEME LOGIC ---
-    let networkChart = null;
-    let wordCloudChart = null;
-
-    const html = document.documentElement;
-    const themeToggle = document.getElementById('themeToggle');
-    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
-    const navLinks = document.getElementById('navLinks');
-
-    // Theme Toggle
-    themeToggle.addEventListener('click', () => {
-        const current = html.getAttribute('data-theme');
-        const next = current === 'dark' ? 'light' : 'dark';
-        html.setAttribute('data-theme', next);
-        themeToggle.querySelector('i').className = next === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
-        
-        // Re-render charts with new theme colors
-        if(networkChart) { networkChart.dispose(); }
-        if(wordCloudChart) { wordCloudChart.dispose(); }
-        initCharts(); 
-    });
-
-    // Mobile Menu
-    mobileMenuBtn.addEventListener('click', () => {
-        navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
-        if(window.innerWidth <= 768) {
-            navLinks.style.flexDirection = 'column';
-            navLinks.style.position = 'absolute';
-            navLinks.style.top = '100%';
-            navLinks.style.left = '0';
-            navLinks.style.right = '0';
-            navLinks.style.background = 'var(--bg)'; // Assumes you have this CSS var
-            navLinks.style.padding = '1rem';
-        }
-    });
-
-    // --- 2. DATASETS ---
-    
-    // Full CSV Data derived from your bibliography
-const networkCsvData = `source,target,weight,year
-King Marco-Felipe,Noakes Catherine J,59,2025
-King Marco-Felipe,López-García Martín,21,2024
-King Marco-Felipe,Sleigh P Andrew,18,2022
-King Marco-Felipe,Gough Hannah L,16,2020
-King Marco-Felipe,Wilson Amanda M,15,2022
-King Marco-Felipe,Barlow Janet F,14,2020
-King Marco-Felipe,Fletcher Louise A,12,2025
-King Marco-Felipe,Dancer Stephanie J,11,2022
-King Marco-Felipe,Halios Christos H,10,2020
-King Marco-Felipe,Reynolds Kelly A,9,2021
-King Marco-Felipe,Hiwar Waseem,8,2025
-King Marco-Felipe,Khan Amirul,7,2020
-King Marco-Felipe,Luo Zhiwen,7,2020
-King Marco-Felipe,Weir Mark H,6,2022
-King Marco-Felipe,Zhang Nan,6,2024
-King Marco-Felipe,Clifton Ian J,5,2021
-King Marco-Felipe,Proctor Jessica,5,2021
-King Marco-Felipe,Miller Daniel,5,2024
-King Marco-Felipe,Peckham Daniel,5,2024
-King Marco-Felipe,Delbosc Nicolas,5,2018
-King Marco-Felipe,Camargo-Valero Miller Alonso,4,2017
-King Marco-Felipe,Hoxey Roger,4,2018
-King Marco-Felipe,Grimmond C Sue B,4,2020
-King Marco-Felipe,Robertson Adam,4,2017
-King Marco-Felipe,Parker Simon T,4,2024
-King Marco-Felipe,Edwards Alexander J,4,2024
-King Marco-Felipe,Akande Oluwafemi K,3,2018
-King Marco-Felipe,Quinn Andrew D,3,2020
-King Marco-Felipe,Sexton Jonathan D,3,2021
-King Marco-Felipe,Abney Sarah E,3,2021
-King Marco-Felipe,Jones Rachael M,3,2021
-King Marco-Felipe,Zhu Min,3,2024
-King Marco-Felipe,Bale Sue,2,2016
-King Marco-Felipe,Waters Liz,2,2016
-King Marco-Felipe,Ibanga Ikpe E,2,2018
-King Marco-Felipe,Steinberg Dave,2,2018
-King Marco-Felipe,Snow Stephen,2,2019
-King Marco-Felipe,Boyson Amy,2,2019
-King Marco-Felipe,Wood Kenneth,2,2025
-King Marco-Felipe,Eadie Ewan,2,2025
-King Marco-Felipe,Pottage Thomas,2,2024
-King Marco-Felipe,Fenwick Abigail,2,2024
-King Marco-Felipe,D'Costa Wilhemina,2,2024
-King Marco-Felipe,Brown Natalie F,2,2024
-King Marco-Felipe,Yaxley Nicola,2,2024
-King Marco-Felipe,Li Yuguo,2,2024
-King Marco-Felipe,Xu Zhikang,2,2024
-King Marco-Felipe,Bate Andrew M,2,2024
-King Marco-Felipe,Miao Doudou,2,2024
-King Marco-Felipe,McGill Gráinne,2,2024
-King Marco-Felipe,Burridge Henry C,2,2021
-King Marco-Felipe,Tidswell Emma,2,2025
-King Marco-Felipe,Zhuang Linan,2,2024
-King Marco-Felipe,Matamoros-Veloza Adriana,2,2017
-King Marco-Felipe,Adams CE,2,2018
-King Marco-Felipe,Robertson C,2,2018
-King Marco-Felipe,Benson Lee,2,2023
-King Marco-Felipe,Hall Ian,2,2024`;
-
-    // Keywords derived from your publication titles
-    const wordCloudData = [
-        {name: 'CFD', value: 100},
-        {name: 'Bioaerosol', value: 95},
-        {name: 'Hospital', value: 90},
-        {name: 'Ventilation', value: 85},
-        {name: 'Infection Risk', value: 80},
-        {name: 'Indoor Air', value: 75},
-        {name: 'COVID-19', value: 70},
-        {name: 'SARS-CoV-2', value: 65},
-        {name: 'Urban Flow', value: 60},
-        {name: 'Surfaces', value: 55},
-        {name: 'Masks', value: 50},
-        {name: 'Hand Hygiene', value: 45},
-        {name: 'Lattice Boltzmann', value: 40},
-        {name: 'Transmission', value: 35},
-        {name: 'Natural Vent', value: 30}
-    ];
-
-    // --- 3. HELPER FUNCTIONS ---
-
-    function parseNetworkData(csv) {
-        const lines = csv.trim().split('\n');
-        const nodesMap = new Map();
-        const links = [];
-        const isDark = html.getAttribute('data-theme') === 'dark';
-        
-        // Colors based on theme
-        const colorMain = isDark ? "#ff7070" : "#c23531"; 
-        const colorCollab = isDark ? "#73c0de" : "#2f4554";
-        const textColor = isDark ? "#eee" : "#333";
-
-        for (let i = 1; i < lines.length; i++) {
-            const parts = lines[i].split(/,(?=(?:(?:[^"]*"){2})*[^"]*$)/); 
-            if(parts.length < 3) continue;
-
-            const source = parts[0].trim();
-            const target = parts[1].trim();
-            const weight = parseInt(parts[2]);
-
-            if (!nodesMap.has(source)) {
-                nodesMap.set(source, { 
-                    id: source, name: source, value: 0, 
-                    itemStyle: { color: colorMain },
-                    label: { show: true, position: 'top', color: textColor }
-                });
-            }
-            if (!nodesMap.has(target)) {
-                nodesMap.set(target, { 
-                    id: target, name: target, value: 0,
-                    itemStyle: { color: colorCollab },
-                    label: { color: textColor }
-                });
-            }
-
-            nodesMap.get(source).value += weight;
-            nodesMap.get(target).value += weight;
-
-            links.push({
-                source: source,
-                target: target,
-                value: weight,
-                lineStyle: { width: Math.sqrt(weight) } 
-            });
-        }
-
-        const nodes = Array.from(nodesMap.values()).map(n => {
-            const size = n.id.includes("King") ? 35 : Math.min(Math.max(n.value * 2, 8), 25);
-            return {
-                ...n,
-                symbolSize: size,
-                label: { show: n.value > 5 || n.id.includes("King"), color: textColor }
-            };
-        });
-
-        return { nodes, links };
-    }
-
-    // --- 4. INIT CHARTS FUNCTION ---
-    function initCharts() {
-        const isDark = html.getAttribute('data-theme') === 'dark';
-        const textColor = isDark ? "#eee" : "#333";
-
-        // --- A. Network Chart ---
-        const networkDom = document.getElementById('networkChart');
-        if (networkDom) {
-            networkChart = echarts.init(networkDom);
-            const graphData = parseNetworkData(networkCsvData);
-
-            networkChart.setOption({
-                backgroundColor: 'transparent',
-                tooltip: {
-                    trigger: 'item',
-                    backgroundColor: isDark ? 'rgba(50,50,50,0.9)' : 'rgba(255,255,255,0.9)',
-                    textStyle: { color: textColor },
-                    formatter: (params) => {
-                        if (params.dataType === 'edge') return `${params.data.source} <-> ${params.data.target}<br/>Papers: ${params.value}`;
-                        return `${params.name}<br/>Total Papers: ${params.value}`;
-                    }
-                },
-                series: [{
-                    type: 'graph',
-                    layout: 'force',
-                    data: graphData.nodes,
-                    links: graphData.links,
-                    roam: true,
-                    label: { position: 'right', formatter: '{b}' },
-                    force: { repulsion: 200, edgeLength: [40, 150] }
-                }]
-            });
-        }
-
-        // --- B. Word Cloud Chart ---
-        const cloudDom = document.getElementById('wordCloudChart');
-        if (cloudDom) {
-            wordCloudChart = echarts.init(cloudDom);
-            
-            // Generate random colors
-            const randomColor = () => {
-                return 'rgb(' + [
-                    Math.round(Math.random() * 160 + (isDark ? 80 : 0)),
-                    Math.round(Math.random() * 160 + (isDark ? 80 : 0)),
-                    Math.round(Math.random() * 160 + (isDark ? 80 : 0))
-                ].join(',') + ')';
-            };
-
-            wordCloudChart.setOption({
-                backgroundColor: 'transparent',
-                tooltip: { show: true },
-                series: [{
-                    type: 'wordCloud',
-                    shape: 'circle',
-                    left: 'center', top: 'center',
-                    width: '95%', height: '95%',
-                    sizeRange: [12, 50],
-                    rotationRange: [-45, 90],
-                    rotationStep: 45,
-                    gridSize: 8,
-                    textStyle: {
-                        fontFamily: 'sans-serif',
-                        fontWeight: 'bold',
-                        color: randomColor
-                    },
-                    data: wordCloudData
-                }]
-            });
-        }
-    }
-
-    // --- 5. EXECUTE ON LOAD ---
-    // Initialize charts immediately
-    initCharts();
-
-    // Handle Window Resize
-    window.addEventListener('resize', () => {
-        if(networkChart) networkChart.resize();
-        if(wordCloudChart) wordCloudChart.resize();
-    });
-
-    // Add filtering capability
-    let currentPeriod = 'all';
-    let minCollabStrength = 2;
-
-    function filterDataByPeriod(period) {
-        // Parse your CSV and filter by year
-        // Return filtered dataset
-    }
-
-    function createCollaboratorRanking(data) {
-        const ranking = document.getElementById('collaboratorRanking');
-        const sorted = data.sort((a, b) => b.value - a.value).slice(0, 15);
-        const maxValue = sorted[0].value;
-        
-        ranking.innerHTML = sorted.map((collab, idx) => `
-            <div class="collab-item">
-                <div class="collab-rank">${idx + 1}</div>
-                <div class="collab-info">
-                    <div class="collab-name">${collab.name}</div>
-                    <div class="collab-bar" style="width: ${(collab.value/maxValue)*100}%"></div>
-                </div>
-                <div class="collab-papers">${collab.value}</div>
-            </div>
-        `).join('');
-    }
-
-    // Timeline button interactivity
-    document.querySelectorAll('.period-btn').forEach(btn => {
-        btn.addEventListener('click', () => {
-            document.querySelector('.period-btn.active').classList.remove('active');
-            btn.classList.add('active');
-            currentPeriod = btn.dataset.period;
-            updateVisualizations(currentPeriod);
-        });
-    });
-
-    // Strength filter
-    document.getElementById('strengthFilter')?.addEventListener('input', (e) => {
-        minCollabStrength = e.target.value;
-        document.getElementById('minPapers').textContent = minCollabStrength;
-        updateNetworkChart(minCollabStrength);
-    });
-
-    // Theme cards click interaction
-    document.querySelectorAll('.theme-card').forEach(card => {
-        card.addEventListener('click', () => {
-            // Could filter network by theme keywords
-            alert('Filter network by this theme!');
-        });
-    });
-    const cards = document.querySelectorAll('.wpe-card');
-    const observer = new IntersectionObserver(entries =>
-        entries.forEach(entry => {
-            if(entry.isIntersecting) entry.target.classList.add('visible');
-                                }),
-    { threshold: 0.2 });
-    cards.forEach(card => observer.observe(card));
-
-/* ========================================
-   PUBLICATIONS - JSON + Dynamic Rendering
-   ======================================== */
-
-document.addEventListener('DOMContentLoaded', function() {
-    
-    const pubList = document.getElementById('pubList');
-    const pubFilters = document.getElementById('pubFilters');
-    const pubLoading = document.getElementById('pubLoading');
-    const pubUpdated = document.getElementById('pubUpdated');
-    const pubSearch = document.getElementById('pubSearch');
-    
-    let publicationsData = [];
-    
-    // ---- THIS IS THE KEY PART: Fetch the JSON ----
-    fetch('data/publications.json')
-        .then(response => {
-            if (!response.ok) throw new Error('Failed to load publications');
-            return response.json();
-        })
-        .then(data => {
-            publicationsData = data.publications;
-            renderFilters(data.filterCategories);
-            renderPublications(publicationsData);
-            
-            if (data.lastUpdated) {
-                pubUpdated.textContent = `Last updated: ${formatDate(data.lastUpdated)}`;
-            }
-            
-            pubLoading.style.display = 'none';
-        })
-        .catch(error => {
-            console.error('Error loading publications:', error);
-            pubLoading.innerHTML = '<i class="fas fa-exclamation-circle"></i> Failed to load publications';
-        });
-    
-    // ---- Render Filter Buttons ----
-    function renderFilters(categories) {
-        pubFilters.innerHTML = categories.map((cat, index) => `
-            <button class="pub-filter-btn ${index === 0 ? 'active' : ''}" data-filter="${cat.id}">
-                ${cat.label}
-            </button>
-        `).join('');
-        
-        // Add event listeners
-        pubFilters.querySelectorAll('.pub-filter-btn').forEach(btn => {
-            btn.addEventListener('click', () => {
-                pubFilters.querySelectorAll('.pub-filter-btn').forEach(b => b.classList.remove('active'));
-                btn.classList.add('active');
-                filterPublications(btn.dataset.filter);
-            });
-        });
-    }
-    
-    // ---- Render Publications ----
-    function renderPublications(pubs) {
-        pubList.innerHTML = pubs.map(pub => createPubCard(pub)).join('');
-        attachCardListeners();
-    }
-    
-    // ---- Create Single Publication Card ----
-    function createPubCard(pub) {
-        const authorsHtml = pub.authors.map(a => 
-            a.self ? `<span class="self">${a.name}</span>` : a.name
-        ).join(', ');
-        
-        const tagsAttr = pub.tags ? pub.tags.join(' ') : '';
-        const featuredClass = pub.featured ? 'featured' : '';
-        const hasImageClass = pub.image ? '' : 'no-image';
-        
-        const citation = `${pub.authors.map(a => a.name).join(', ')} (${pub.year}). ${pub.title}. ${pub.journal}${pub.volume ? ', ' + pub.volume : ''}${pub.pages ? ', ' + pub.pages : ''}. https://doi.org/${pub.doi}`;
-        
-        return `
-            <article class="pub-card ${featuredClass} ${hasImageClass}" data-tags="${tagsAttr} ${pub.featured ? 'featured' : ''}" data-id="${pub.id}">
-                <div class="pub-image">
-                    ${pub.badge ? `<span class="pub-badge">⭐ ${pub.badge}</span>` : ''}
-                    <span class="pub-year-badge">${pub.year}</span>
-                    ${pub.image 
-                        ? `<img src="${pub.image}" alt="${pub.title}" loading="lazy">`
-                        : `<div class="pub-image-placeholder">
-                                <i class="fas fa-file-alt"></i>
-                                <span>${pub.journal.split(' ')[0]}</span>
-                           </div>`
-                    }
-                </div>
-                
-                <div class="pub-content">
-                    <h3 class="pub-title">
-                        <a href="https://doi.org/${pub.doi}" target="_blank" rel="noopener">
-                            ${pub.title}
-                        </a>
-                    </h3>
-                    
-                    <p class="pub-authors">${authorsHtml}</p>
-                    
-                    <p class="pub-venue">
-                        <i class="fas fa-journal-whills"></i>
-                        <span class="journal">${pub.journal}</span>${pub.volume ? `, ${pub.volume}` : ''}${pub.pages ? ` (${pub.pages})` : ''}
-                    </p>
-                    
-                    ${pub.abstract ? `
-                        <div class="pub-abstract">
-                            <button class="abstract-toggle">
-                                <i class="fas fa-chevron-down"></i> Abstract
-                            </button>
-                            <div class="abstract-content">
-                                <p>${pub.abstract}</p>
+                        <a class="more" href="https://www.healthybuildingsnetwork.org/blog/interview_marco.html" target="_blank" rel="noopener">Read my interview <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
+
+                    <article class="role-card" style="--role-color: #8a6fc0">
+                        <div class="role-card-top">
+                            <span class="role-icon"><i class="fas fa-network-wired" aria-hidden="true"></i></span>
+                            <div>
+                                <span class="role-title">Treasurer</span>
+                                <h3><a href="https://ukieg.org" target="_blank" rel="noopener">UK Indoor Environments Group</a></h3>
                             </div>
                         </div>
-                    ` : ''}
-                    
-                    <div class="pub-metrics">
-                        ${pub.citations ? `
-                            <span class="pub-citations" title="Google Scholar citations">
-                                <i class="fas fa-quote-right"></i> ${pub.citations} citations
-                            </span>
-                        ` : ''}
-                        ${pub.openAccess ? `
-                            <span class="pub-access open-access" title="Open Access">
-                                <i class="fas fa-lock-open"></i> Open Access
-                            </span>
-                        ` : ''}
-                    </div>
-                    
-                    <div class="pub-actions">
-                        <a href="https://doi.org/${pub.doi}" target="_blank" class="pub-btn" rel="noopener">
-                            <i class="fas fa-external-link-alt"></i> DOI
-                        </a>
-                        ${pub.pdf ? `
-                            <a href="${pub.pdf}" target="_blank" class="pub-btn">
-                                <i class="fas fa-file-pdf"></i> PDF
-                            </a>
-                        ` : ''}
-                        <button class="pub-btn cite-btn" data-citation="${escapeHtml(citation)}">
-                            <i class="fas fa-quote-left"></i> Cite
-                        </button>
+                        <p>Supporting the UK network of researchers and practitioners working on indoor environments and health.</p>
+                        <a class="more" href="https://ukieg.org" target="_blank" rel="noopener">Visit UKIEG <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESEARCH -->
+        <section class="section" id="research" aria-labelledby="research-title">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">Research</span>
+                    <h2 id="research-title">Making invisible risks visible</h2>
+                    <p>From hospital wards to city streets, my work links airflow, aerosols and people to quantify infection risk and test what reduces it.</p>
+                </div>
+
+                <div class="theme-grid">
+                    <article class="theme-card" style="--theme-color: #2b9e94">
+                        <i class="fas fa-virus" aria-hidden="true"></i>
+                        <h3>Airborne infection risk</h3>
+                        <p>Stochastic and mechanistic models, from Wells–Riley to QMRA and Monte Carlo methods, that quantify transmission in real buildings.</p>
+                        <p class="keywords">COVID-19 · Bioaerosols · SARS-CoV-2</p>
+                    </article>
+                    <article class="theme-card" style="--theme-color: #d05a5a">
+                        <i class="fas fa-hospital" aria-hidden="true"></i>
+                        <h3>Hospital environments</h3>
+                        <p>Ventilation, airflow and bioaerosol sampling on hospital wards, from multi-zone ward models to field studies with NHS partners.</p>
+                        <p class="keywords">Ventilation · Indoor air · Surfaces</p>
+                    </article>
+                    <article class="theme-card" style="--theme-color: #2b6cb0">
+                        <i class="fas fa-wind" aria-hidden="true"></i>
+                        <h3>Computational fluid dynamics</h3>
+                        <p>High-fidelity and GPU lattice-Boltzmann simulation of indoor and urban airflow, validated against experiments.</p>
+                        <p class="keywords">CFD · Lattice Boltzmann · Urban flow</p>
+                    </article>
+                    <article class="theme-card" style="--theme-color: #c08a1e">
+                        <i class="fas fa-shield-halved" aria-hidden="true"></i>
+                        <h3>Prevention &amp; mitigation</h3>
+                        <p>Testing interventions such as Far-UVC, air cleaners, masks, hand hygiene and cleaning, and the trade-offs between them.</p>
+                        <p class="keywords">Far-UVC · Masks · Hand hygiene · Risk assessment</p>
+                    </article>
+                </div>
+
+                <h3 class="subhead">Research in motion <small>Simulations and experiments that visualise airflow</small></h3>
+                <div class="media-grid">
+                    <article class="media-card">
+                        <div class="media-frame">
+                            <button class="yt-btn" type="button" data-id="aMNfqDXwF-Y" data-title="Hospital ward airflow" aria-label="Play video: Hospital ward airflow">
+                                <img src="https://i.ytimg.com/vi/aMNfqDXwF-Y/hqdefault.jpg" alt="" loading="lazy" decoding="async">
+                            </button>
+                        </div>
+                        <div class="media-caption">
+                            <span class="media-kind">Video · CFD</span>
+                            <h3>Hospital ward airflow</h3>
+                            <p>Simulated particle dispersion from a cough in a four-bed hospital ward (demonstration).</p>
+                        </div>
+                    </article>
+                    <article class="media-card">
+                        <div class="media-frame">
+                            <button class="yt-btn" type="button" data-id="VkKM9rOdays" data-title="Smoke tracer in a Nightingale ward" aria-label="Play video: Smoke tracer in a Nightingale ward">
+                                <img src="https://i.ytimg.com/vi/VkKM9rOdays/hqdefault.jpg" alt="" loading="lazy" decoding="async">
+                            </button>
+                        </div>
+                        <div class="media-caption">
+                            <span class="media-kind">Video · Experiment</span>
+                            <h3>Smoke tracer</h3>
+                            <p>Visualising the movement of air in a six-bed Nightingale ward.</p>
+                        </div>
+                    </article>
+                    <article class="media-card">
+                        <div class="media-frame">
+                            <button class="yt-btn" type="button" data-id="lLXdHS4rG5s" data-title="Lattice-Boltzmann airflow around cubes" aria-label="Play video: Lattice-Boltzmann airflow around cubes">
+                                <img src="https://i.ytimg.com/vi/lLXdHS4rG5s/hqdefault.jpg" alt="" loading="lazy" decoding="async">
+                            </button>
+                        </div>
+                        <div class="media-caption">
+                            <span class="media-kind">Video · CFD</span>
+                            <h3>Lattice-Boltzmann method</h3>
+                            <p>GPU lattice-Boltzmann simulation of airflow around obstacles.</p>
+                        </div>
+                    </article>
+                    <article class="media-card">
+                        <div class="media-frame">
+                            <img src="images/opt/bridgewater.webp" width="1200" height="675" loading="lazy" decoding="async" alt="CFD simulation of airflow around Bridgewater Place, a high-rise building in Leeds, showing streamlines coloured by velocity magnitude">
+                        </div>
+                        <div class="media-caption">
+                            <span class="media-kind">Image · Urban CFD</span>
+                            <h3>Wind around Bridgewater Place, Leeds</h3>
+                            <p>Streamlines coloured by velocity magnitude around a high-rise building, with velocity contours.</p>
+                        </div>
+                    </article>
+                    <article class="media-card">
+                        <div class="media-frame">
+                            <img src="images/opt/urban-streamlines.webp" width="1200" height="690" loading="lazy" decoding="async" alt="CFD streamlines coloured from blue to red by velocity passing over and around buildings on an urban site model">
+                        </div>
+                        <div class="media-caption">
+                            <span class="media-kind">Image · Urban CFD</span>
+                            <h3>Urban wind flow</h3>
+                            <p>Streamlines coloured by velocity over a detailed urban site model, showing the wake behind a building.</p>
+                        </div>
+                    </article>
+                    <article class="media-card">
+                        <div class="media-frame">
+                            <img src="images/opt/cube-array-les.webp" width="1200" height="690" loading="lazy" decoding="async" alt="Turbulent flow through an array of purple cubes, with translucent vortical structures and streamlines coloured by velocity">
+                        </div>
+                        <div class="media-caption">
+                            <span class="media-kind">Image · CFD</span>
+                            <h3>Turbulence in a cube array</h3>
+                            <p>Vortical structures (Q-criterion) and streamlines coloured by velocity through an array of cubes.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PUBLICATIONS (rendered from data/publications.json) -->
+        <section class="section section-alt" id="publications" aria-labelledby="pubs-title">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">Publications</span>
+                    <h2 id="pubs-title">Selected publications</h2>
+                    <p>Recent and key peer-reviewed papers. Select a figure to enlarge it.</p>
+                </div>
+                <div class="pub-toolbar">
+                    <p id="pubUpdated"></p>
+                    <div class="links">
+                        <a class="btn btn-outline" href="https://scholar.google.com/citations?user=avLSE_oAAAAJ" target="_blank" rel="noopener"><i class="fab fa-google-scholar" aria-hidden="true"></i> Full list on Google Scholar</a>
+                        <a class="btn btn-outline" href="https://orcid.org/0000-0001-7010-476X" target="_blank" rel="noopener"><i class="fab fa-orcid" aria-hidden="true"></i> ORCID</a>
                     </div>
                 </div>
-            </article>
-        `;
-    }
-    
-    // ---- Attach Event Listeners to Cards ----
-    function attachCardListeners() {
-        // Abstract toggles
-        document.querySelectorAll('.abstract-toggle').forEach(btn => {
-            btn.addEventListener('click', () => {
-                btn.parentElement.classList.toggle('open');
-            });
-        });
-        
-        // Citation copy buttons
-        document.querySelectorAll('.cite-btn').forEach(btn => {
-            btn.addEventListener('click', async () => {
-                const citation = btn.dataset.citation;
-                
-                try {
-                    await navigator.clipboard.writeText(citation);
-                    showCopied(btn);
-                } catch (err) {
-                    // Fallback
-                    const textarea = document.createElement('textarea');
-                    textarea.value = citation;
-                    textarea.style.cssText = 'position:fixed;opacity:0';
-                    document.body.appendChild(textarea);
-                    textarea.select();
-                    document.execCommand('copy');
-                    document.body.removeChild(textarea);
-                    showCopied(btn);
-                }
-            });
-        });
-    }
-    
-    function showCopied(btn) {
-        const original = btn.innerHTML;
-        btn.innerHTML = '<i class="fas fa-check"></i> Copied!';
-        btn.classList.add('copied');
-        setTimeout(() => {
-            btn.innerHTML = original;
-            btn.classList.remove('copied');
-        }, 2000);
-    }
-    
-    // ---- Filter Publications ----
-    function filterPublications(filter) {
-        const cards = document.querySelectorAll('.pub-card');
-        
-        cards.forEach(card => {
-            const tags = card.dataset.tags || '';
-            
-            if (filter === 'all') {
-                card.classList.remove('hidden');
-            } else if (tags.includes(filter)) {
-                card.classList.remove('hidden');
-            } else {
-                card.classList.add('hidden');
-            }
-        });
-    }
-    
-    // ---- Search ----
-    if (pubSearch) {
-        pubSearch.addEventListener('input', (e) => {
-            const query = e.target.value.toLowerCase().trim();
-            
-            // Reset filters to "All"
-            pubFilters.querySelectorAll('.pub-filter-btn').forEach(b => b.classList.remove('active'));
-            pubFilters.querySelector('[data-filter="all"]')?.classList.add('active');
-            
-            const cards = document.querySelectorAll('.pub-card');
-            
-            cards.forEach(card => {
-                const text = card.textContent.toLowerCase();
-                
-                if (query === '' || text.includes(query)) {
-                    card.classList.remove('hidden');
-                } else {
-                    card.classList.add('hidden');
-                }
-            });
-        });
-    }
-    
-    // ---- Utilities ----
-    function escapeHtml(str) {
-        const div = document.createElement('div');
-        div.textContent = str;
-        return div.innerHTML.replace(/"/g, '&quot;');
-    }
-    
-    function formatDate(dateStr) {
-        const date = new Date(dateStr);
-        return date.toLocaleDateString('en-GB', { 
-            day: 'numeric', 
-            month: 'long', 
-            year: 'numeric' 
-        });
-    }
-    
-});
-</script>
+                <ul class="pub-list" id="pubList" aria-live="polite">
+                    <li class="pub-status"><i class="fas fa-spinner fa-spin" aria-hidden="true"></i> Loading publications…</li>
+                </ul>
+                <noscript><p class="pub-status">Publications need JavaScript. See the full list on <a href="https://scholar.google.com/citations?user=avLSE_oAAAAJ">Google Scholar</a>.</p></noscript>
+                <p class="visually-hidden" id="copyStatus" role="status"></p>
+            </div>
+        </section>
+
+        <!-- PEOPLE -->
+        <section class="section" id="people" aria-labelledby="people-title">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">People</span>
+                    <h2 id="people-title">Research group</h2>
+                    <p>PhD researchers I supervise, and where my former students are now.</p>
+                </div>
+
+                <h3 class="subhead">Current researchers</h3>
+                <ul class="people-grid">
+                    <li class="person">
+                        <img src="images/opt/researchers/xiaoxuan.webp" width="200" height="200" loading="lazy" alt="">
+                        <h4>Xiaoxuan Qin</h4>
+                        <p class="now">PhD candidate</p>
+                        <p class="topic">Quantitative microbial risk assessment techniques for fomite transmission.</p>
+                    </li>
+                    <li class="person">
+                        <img src="images/opt/researchers/anushi.webp" width="240" height="240" loading="lazy" alt="">
+                        <h4>Anushi Khandare</h4>
+                        <p class="now">PhD candidate</p>
+                        <p class="topic">The effect of air-cleaning devices on airborne and surface microbial samples in hospitals.</p>
+                    </li>
+                    <li class="person">
+                        <img src="images/opt/researchers/danny.webp" width="240" height="240" loading="lazy" alt="">
+                        <h4>Danny Blundell</h4>
+                        <p class="now">PhD candidate</p>
+                        <p class="topic">Distribution of microbial pathogens in aerosols and the implications for airborne transmission.</p>
+                    </li>
+                    <li class="person">
+                        <img src="images/opt/researchers/becky.webp" width="200" height="200" loading="lazy" alt="">
+                        <h4>Rebecca Sale</h4>
+                        <p class="now">PhD candidate</p>
+                        <p class="topic">Managing at home in times of crisis: how climate, COVID-19 and cost-of-living crises intersect in everyday life.</p>
+                    </li>
+                    <li class="person">
+                        <img src="images/opt/researchers/yoonhee.webp" width="200" height="200" loading="lazy" alt="">
+                        <h4>Yoonhee Jung</h4>
+                        <p class="now">PhD candidate, University of Arizona</p>
+                        <p class="topic">Risk–risk trade-offs and risk perception in cleaning and disinfection with “green” products.</p>
+                    </li>
+                </ul>
+
+                <h3 class="subhead">Alumni <small>Where they are now</small></h3>
+                <ul class="people-grid">
+                    <li class="person">
+                        <img src="images/opt/researchers/ciara.webp" width="240" height="240" loading="lazy" alt="">
+                        <h4>Dr Ciara Higham</h4>
+                        <p class="now">PDRA, University of Sheffield</p>
+                        <p class="topic">Characterising AMPAS, a time-dependent automatic microorganism sampler.</p>
+                    </li>
+                    <li class="person">
+                        <img src="images/opt/researchers/waseem.webp" width="200" height="200" loading="lazy" alt="">
+                        <h4>Dr Waseem Hiwar</h4>
+                        <p class="now">PDRA, University of Leeds</p>
+                        <p class="topic">Characterisation of bioaerosols in hospital patient wards.</p>
+                    </li>
+                    <li class="person">
+                        <img src="images/opt/researchers/alex.webp" width="240" height="240" loading="lazy" alt="">
+                        <h4>Dr Alexander Edwards</h4>
+                        <p class="now">Lecturer, University of Bristol</p>
+                        <p class="topic">Evaluating infection risk in multi-bed hospital wards using Wells–Riley models.</p>
+                    </li>
+                    <li class="person">
+                        <img src="images/opt/researchers/jemma.webp" width="240" height="240" loading="lazy" alt="">
+                        <h4>Dr Jemma Phillips</h4>
+                        <p class="now">Lecturer</p>
+                        <p class="topic">Gastrointestinal pathogen exposure from distal and proximal sources in New Delhi.</p>
+                    </li>
+                    <li class="person">
+                        <img src="images/opt/researchers/bushra.webp" width="240" height="240" loading="lazy" alt="">
+                        <h4>Dr Bushra Hasan</h4>
+                        <p class="now">Bolton Council</p>
+                        <p class="topic">How user behaviour and toilet design influence SARS-CoV-2 exposure in shared sanitation facilities.</p>
+                    </li>
+                </ul>
+
+                <div class="prospective" id="prospective">
+                    <div>
+                        <h3>Prospective PhD students</h3>
+                        <p>I supervise computational and experimental projects on airborne infection, ventilation and healthy buildings. Email me with your CV and a short note on the questions that interest you.</p>
+                        <div class="hero-actions">
+                            <a class="btn btn-primary" href="mailto:m.f.king@leeds.ac.uk?subject=PhD%20enquiry"><i class="fas fa-envelope" aria-hidden="true"></i> Email about a PhD</a>
+                            <a class="btn btn-outline" href="https://phd.leeds.ac.uk/project/2422-microfluidic-platforms-for-airborne-pathogen-analysis-in-a-clinical-setting" target="_blank" rel="noopener">Advertised project</a>
+                        </div>
+                    </div>
+                    <div class="faq">
+                        <details>
+                            <summary>Are you accepting PhD students? <i class="fas fa-chevron-down" aria-hidden="true"></i></summary>
+                            <p>Yes. I welcome enquiries from motivated students, and I am particularly interested in candidates with backgrounds in fluid dynamics, applied mathematics or civil engineering.</p>
+                        </details>
+                        <details>
+                            <summary>What technical skills do I need? <i class="fas fa-chevron-down" aria-hidden="true"></i></summary>
+                            <p>My research is computationally intensive, so experience with CFD (OpenFOAM, Ansys) or programming (Python, C++, MATLAB) is highly desirable. I also supervise experimental projects where laboratory skills are the priority.</p>
+                        </details>
+                        <details>
+                            <summary>Is funding available? <i class="fas fa-chevron-down" aria-hidden="true"></i></summary>
+                            <p>Funding is competitive. I support applications for EPSRC DTP scholarships and University of Leeds research scholarships. If you have self-funding or government sponsorship, please say so clearly in your first email.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <h3 class="subhead" id="collaborators">Collaborators <small>Frequent co-authors and partners</small></h3>
+                <ul class="collab-grid">
+                    <li class="collab">
+                        <img src="images/opt/collaborators/cath.webp" width="240" height="240" loading="lazy" alt="">
+                        <div>
+                            <h4>Prof. Catherine Noakes</h4>
+                            <p class="role">Professor of Environmental Engineering for Buildings</p>
+                            <p class="inst">University of Leeds</p>
+                            <p class="tags">CFD · Infection control · Ventilation</p>
+                            <div class="collab-links">
+                                <a href="https://scholar.google.com/citations?user=aclEEm8AAAAJ" target="_blank" rel="noopener" aria-label="Catherine Noakes on Google Scholar"><i class="fab fa-google-scholar" aria-hidden="true"></i></a>
+                                <a href="https://eps.leeds.ac.uk/civil-engineering/staff/169/professor-catherine-noakes" target="_blank" rel="noopener" aria-label="Catherine Noakes, university profile"><i class="fas fa-user" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="collab">
+                        <img src="images/opt/collaborators/martin.webp" width="240" height="240" loading="lazy" alt="">
+                        <div>
+                            <h4>Prof. Martín López-García</h4>
+                            <p class="role">Professor of Mathematical Biology</p>
+                            <p class="inst">University of Leeds</p>
+                            <p class="tags">Epidemiology · QMRA · Bayesian inference</p>
+                            <div class="collab-links">
+                                <a href="https://scholar.google.com/citations?user=zqaTyfsAAAAJ" target="_blank" rel="noopener" aria-label="Martín López-García on Google Scholar"><i class="fab fa-google-scholar" aria-hidden="true"></i></a>
+                                <a href="https://matml.github.io" target="_blank" rel="noopener" aria-label="Martín López-García, personal website"><i class="fas fa-user" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="collab">
+                        <img src="images/opt/collaborators/louise.webp" width="200" height="200" loading="lazy" alt="">
+                        <div>
+                            <h4>Dr Louise Fletcher</h4>
+                            <p class="role">Lecturer in Environmental Engineering</p>
+                            <p class="inst">University of Leeds</p>
+                            <p class="tags">Bioaerosols · Microbiology · UV disinfection</p>
+                        </div>
+                    </li>
+                    <li class="collab">
+                        <img src="images/opt/collaborators/andy.webp" width="200" height="200" loading="lazy" alt="">
+                        <div>
+                            <h4>Prof. Andrew Sleigh</h4>
+                            <p class="role">Professor of Fluid Dynamics</p>
+                            <p class="inst">University of Leeds</p>
+                            <p class="tags">CFD · Lattice Boltzmann</p>
+                        </div>
+                    </li>
+                    <li class="collab">
+                        <img src="images/opt/collaborators/amir.webp" width="240" height="240" loading="lazy" alt="">
+                        <div>
+                            <h4>Dr Amirul Khan</h4>
+                            <p class="role">Lecturer in Fluid Dynamics</p>
+                            <p class="inst">University of Leeds</p>
+                            <p class="tags">CFD · Lattice Boltzmann · Indoor and outdoor airflow</p>
+                            <div class="collab-links">
+                                <a href="https://scholar.google.co.uk/citations?user=rxdfxo4AAAAJ" target="_blank" rel="noopener" aria-label="Amirul Khan on Google Scholar"><i class="fab fa-google-scholar" aria-hidden="true"></i></a>
+                                <a href="https://eps.leeds.ac.uk/civil-engineering/staff/502/dr-amirul-khan" target="_blank" rel="noopener" aria-label="Amirul Khan, university profile"><i class="fas fa-user" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="collab">
+                        <img src="images/opt/collaborators/amanda.webp" width="240" height="240" loading="lazy" alt="">
+                        <div>
+                            <h4>Dr Amanda Wilson</h4>
+                            <p class="role">Assistant Professor, College of Public Health</p>
+                            <p class="inst">University of Arizona</p>
+                            <p class="tags">Risk trade-offs · Surface transmission · QMRA</p>
+                            <div class="collab-links">
+                                <a href="https://scholar.google.com/citations?user=doq2fwEAAAAJ" target="_blank" rel="noopener" aria-label="Amanda Wilson on Google Scholar"><i class="fab fa-google-scholar" aria-hidden="true"></i></a>
+                                <a href="https://publichealth.arizona.edu/directory/amanda-wilson" target="_blank" rel="noopener" aria-label="Amanda Wilson, university profile"><i class="fas fa-user" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="collab">
+                        <img src="images/opt/collaborators/janet.webp" width="219" height="219" loading="lazy" alt="">
+                        <div>
+                            <h4>Prof. Janet Barlow</h4>
+                            <p class="role">Professor of Environmental Physics</p>
+                            <p class="inst">University of Reading</p>
+                            <p class="tags">Atmospheric physics · Measurement</p>
+                            <div class="collab-links">
+                                <a href="https://research.reading.ac.uk/meteorology/people/janet-barlow/" target="_blank" rel="noopener" aria-label="Janet Barlow, university profile"><i class="fas fa-user" aria-hidden="true"></i></a>
+                                <a href="https://www.linkedin.com/in/janet-f-barlow-ab636512" target="_blank" rel="noopener" aria-label="Janet Barlow on LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="collab">
+                        <img src="images/opt/collaborators/stephanie.webp" width="200" height="200" loading="lazy" alt="">
+                        <div>
+                            <h4>Prof. Stephanie Dancer</h4>
+                            <p class="role">Clinical Microbiology</p>
+                            <p class="inst">Edinburgh Napier University</p>
+                            <p class="tags">Hospital cleaning · Hand hygiene · Airborne risk</p>
+                            <div class="collab-links">
+                                <a href="https://scholar.google.com/citations?user=hv587NEAAAAJ" target="_blank" rel="noopener" aria-label="Stephanie Dancer on Google Scholar"><i class="fab fa-google-scholar" aria-hidden="true"></i></a>
+                                <a href="https://napier-repository.worktribe.com/person/124327/prof-stephanie-dancer" target="_blank" rel="noopener" aria-label="Stephanie Dancer, university profile"><i class="fas fa-user" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="collab">
+                        <img src="images/opt/collaborators/nan.webp" width="240" height="240" loading="lazy" alt="">
+                        <div>
+                            <h4>Dr Nan Zhang</h4>
+                            <p class="role">Built environment &amp; infection transmission</p>
+                            <p class="inst">Beijing University of Technology</p>
+                            <p class="tags">Risk analysis · Surface contact modelling</p>
+                        </div>
+                    </li>
+                    <li class="collab">
+                        <img src="images/opt/collaborators/chuck.webp" width="240" height="240" loading="lazy" alt="">
+                        <div>
+                            <h4>Prof. Chuck Gerba</h4>
+                            <p class="role">Environmental microbiology</p>
+                            <p class="inst">University of Arizona</p>
+                            <p class="tags">Infectious disease transmission · Hand hygiene · Surface cleaning</p>
+                            <div class="collab-links">
+                                <a href="https://scholar.google.com/citations?user=NS3FsgsAAAAJ" target="_blank" rel="noopener" aria-label="Chuck Gerba on Google Scholar"><i class="fab fa-google-scholar" aria-hidden="true"></i></a>
+                                <a href="https://west.arizona.edu/person/charles-gerba" target="_blank" rel="noopener" aria-label="Chuck Gerba, university profile"><i class="fas fa-user" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section contact" id="contact" aria-labelledby="contact-title">
+            <div class="container contact-grid">
+                <div>
+                    <span class="eyebrow">Contact</span>
+                    <h2 id="contact-title">Get in touch</h2>
+                    <p>Interested in collaborating, PhD supervision, media comment or a speaking invitation? I'd be glad to hear from you.</p>
+                    <a class="btn btn-primary" href="mailto:m.f.king@leeds.ac.uk"><i class="fas fa-envelope" aria-hidden="true"></i> m.f.king@leeds.ac.uk</a>
+                    <address>
+                        School of Civil Engineering<br>
+                        University of Leeds<br>
+                        Leeds LS2 9JT, United Kingdom
+                    </address>
+                </div>
+                <div class="contact-panel">
+                    <h3>Profiles</h3>
+                    <ul class="link-list">
+                        <li><a href="https://scholar.google.com/citations?user=avLSE_oAAAAJ" target="_blank" rel="noopener"><i class="fab fa-google-scholar" aria-hidden="true"></i> Google Scholar</a></li>
+                        <li><a href="https://orcid.org/0000-0001-7010-476X" target="_blank" rel="noopener"><i class="fab fa-orcid" aria-hidden="true"></i> ORCID</a></li>
+                        <li><a href="https://eps.leeds.ac.uk/civil-engineering/staff/514/dr-marco-felipe-king" target="_blank" rel="noopener"><i class="fas fa-building-columns" aria-hidden="true"></i> University profile</a></li>
+                        <li><a href="https://www.researchgate.net/profile/Marco_Felipe_King" target="_blank" rel="noopener"><i class="fab fa-researchgate" aria-hidden="true"></i> ResearchGate</a></li>
+                        <li><a href="https://www.linkedin.com/in/marco-felipe-king-b6683a35/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a></li>
+                        <li><a href="https://x.com/MarcoFelipeKing" target="_blank" rel="noopener"><i class="fab fa-x-twitter" aria-hidden="true"></i> X</a></li>
+                    </ul>
+                    <h3>Media &amp; event organisers</h3>
+                    <ul class="link-list">
+                        <li><a href="images/MFK_2025.jpg" download><i class="fas fa-camera" aria-hidden="true"></i> High-res photo</a></li>
+                        <li><a href="assets/bio/bio_text.txt" download><i class="fas fa-file-lines" aria-hidden="true"></i> Short bio (TXT)</a></li>
+                        <li><a href="cv/MFK_CV_2025.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf" aria-hidden="true"></i> CV (PDF)</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <span>© 2026 Dr Marco-Felipe King · University of Leeds</span>
+            <a href="#top">Back to top</a>
+        </div>
+    </footer>
+
+    <!-- Publication figure viewer -->
+    <dialog class="lightbox" id="figureLightbox" aria-label="Publication figure">
+        <div class="lightbox-inner">
+            <div class="lightbox-img"><img src="" alt=""></div>
+            <div class="lightbox-foot">
+                <p><a data-lb="link" href="#" target="_blank" rel="noopener"><span data-lb="title"></span></a><small data-lb="credit"></small></p>
+                <button class="icon-btn" type="button" data-lb="close" aria-label="Close figure"><i class="fas fa-xmark" aria-hidden="true"></i></button>
+            </div>
+        </div>
+    </dialog>
 </body>
 </html>

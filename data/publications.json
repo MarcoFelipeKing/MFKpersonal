@@ -1,165 +1,337 @@
 {
-  "lastUpdated": "2026-07-01",
+  "lastUpdated": "2026-10-14",
   "publications": [
     {
-      "id": "edwards-2026-naturalvent",
-      "title": "The role of natural ventilation in long-range airborne transmission in a hospital respiratory ward: A Monte Carlo simulation",
+      "id": "higham-2026-ampas",
+      "title": "Evaluation of a time-resolved method for aerosol deposition using the AMPAS device and a LiCl tracer",
       "authors": [
-        { "name": "Edwards, A.J." },
-        { "name": "King, M-F.", "self": true },
-        { "name": "López-García, M." },
-        { "name": "Peckham, D." },
-        { "name": "Noakes, C.J." }
+        {
+          "name": "Higham, C.A."
+        },
+        {
+          "name": "Carnegie, A."
+        },
+        {
+          "name": "Hiwar, W."
+        },
+        {
+          "name": "Fletcher, L."
+        },
+        {
+          "name": "Noakes, C.J."
+        },
+        {
+          "name": "King, M-F.",
+          "self": true
+        }
       ],
       "year": 2026,
       "journal": "Indoor Environments",
       "volume": "3",
-      "pages": "100056",
-      "doi": "10.1016/j.indenv.2026.100056",
-      "pdf": null,
-      "image": null,
-      "abstract": "Natural ventilation in hospital wards is governed by transient weather conditions and building geometry, making infection risk assessment under real-world conditions complex. This Monte Carlo simulation study evaluates the role of natural ventilation variability on long-range airborne transmission risk in a respiratory ward, providing probabilistic estimates of infection exposure across a range of ventilation scenarios.",
-      "tags": ["ventilation", "infection", "hospital"],
+      "issue": "3",
+      "pages": "100179",
+      "doi": "10.1016/j.indenv.2026.100179",
+      "image": "images/publications/higham-2026-ampas.webp",
+      "imageAlt": "Photograph and exploded diagram of the AMPAS automated multiplate passive air sampler, showing the rotating acrylic plate holder, six 55 mm plate recesses and stepper motor.",
+      "imageCredit": "Fig. 1, Higham et al. (2026) · CC BY 4.0",
+      "tags": [
+        "experimental",
+        "ventilation"
+      ],
       "featured": true,
-      "badge": "New 2026",
-      "citations": 1,
-      "openAccess": true
+      "badge": "New",
+      "openAccess": true,
+      "abstract": "Passive air sampling with settle plates measures particle deposition but is limited to a single, time-averaged interval and requires manual intervention. The Automated Multiplate Passive Air Sampler (AMPAS) enables sequential sampling, with previous studies assessing microbial deposition. Using microorganisms can have higher variability and chemical tracers offer a stable alternative with improved analytical precision. This study evaluates AMPAS performance with a LiCl tracer for characterising aerosol deposition under controlled ventilation. A 10% LiCl solution was aerosolised into a mechanically ventilated chamber at two ventilation rates: 1.5 and 10 ACH. Deposition was collected using AMPAS devices with 30 and 60 min intervals across nine locations, with three consecutive repeated samples per location. Additional 55 and 90 mm plates assessed plate-size effects. Lithium was recovered and quantified using ICP-MS. Deposition rates were analysed using a linear mixed-effects model to test the effect of ventilation, sampling interval, location and experiment index. Plate-size effects and consecutive replicate variability were evaluated. Ventilation was the dominant determinant of deposition with 10 ACH producing a 58% reduction in normalised deposition rate relative to 1.5 ACH (p < 0.001). Sampling interval had no significant effect and location variability was minor compared with experiment variability. Deposition per unit area did not differ statistically between plate sizes. AMPAS combined with a LiCl tracer provides a reproducible, sensitive, time-resolved method for aerosol deposition. It robustly detects ventilation-driven changes and supports the use of smaller plate sizes. It offers a framework for evaluating ventilation performance and validating models.",
+      "abstractLabel": "Abstract"
+    },
+    {
+      "id": "edwards-2026-naturalvent",
+      "title": "The role of natural ventilation in long-range airborne transmission in a hospital respiratory ward: A Monte Carlo simulation",
+      "authors": [
+        {
+          "name": "Edwards, A.J."
+        },
+        {
+          "name": "King, M-F.",
+          "self": true
+        },
+        {
+          "name": "López-García, M."
+        },
+        {
+          "name": "Peckham, D."
+        },
+        {
+          "name": "Noakes, C.J."
+        }
+      ],
+      "year": 2026,
+      "journal": "Indoor Environments",
+      "volume": "3",
+      "issue": "1",
+      "pages": "100153",
+      "doi": "10.1016/j.indenv.2026.100153",
+      "image": "images/publications/edwards-2026-naturalvent.webp",
+      "imageAlt": "Two panels of simulated exposures over 24 hours with median, mean and uncertainty bands, comparing natural ventilation only against natural ventilation plus 3 air changes per hour of mechanical ventilation.",
+      "imageCredit": "Fig. 4, Edwards et al. (2026) · CC BY 4.0",
+      "tags": [
+        "ventilation",
+        "infection",
+        "hospital",
+        "modelling"
+      ],
+      "featured": true,
+      "citations": 2,
+      "openAccess": true,
+      "abstract": "Quantitative Microbial Risk Assessment (QMRA) is a well-established framework for assessing the risk of airborne transmission. However, deterministic approaches fail to identify the relative importance of variable factors affecting infection risk such as natural ventilation. In this work, a QMRA model of a naturally ventilated UK hospital respiratory ward is extended using a Monte Carlo simulation, incorporating stochastic effects. The model couples transient airflow data from a network-based ventilation model, CONTAM, with an airborne infection model. The stochasticity allows for the variation of the infectiousness of the infector, accounting for population heterogeneity, and weather on the day of the outbreak, influencing airflow and natural ventilation. show that effects of external weather conditions on indoor airflow dominate infection risk outcomes (i.e., particular days experience inherently high or low risk), regardless of the infector’s infectiousness. This is predominantly driven by the wind direction and, consequently, inter-zonal indoor airflow patterns. demonstrate the complexity of natural ventilation, with higher ventilation rates not always leading to decreased infection risk but instead, increasing the transport of infectious pathogens between zones and therefore, exposure. The interplay between natural and mechanical ventilation is also explored. This work highlights nuances present when assessing outbreaks and further highlights the complex role that indoor airflow and ventilation play in long-range airborne transmission. By extending existing QMRA models to include stochastic effects, it is possible to investigate a wider range of scenarios and thus, provide a more realistic quantification of infection risk and the factors that affect airborne transmission.",
+      "abstractLabel": "Abstract"
     },
     {
       "id": "hiwar-2025-faruvc",
       "title": "Experimental analysis to quantify inactivation of microorganisms by Far-UVC irradiation in indoor environments",
       "authors": [
-        { "name": "Hiwar, W." },
-        { "name": "Adamson, C.S." },
-        { "name": "Brenner, D.J." },
-        { "name": "Fletcher, L.A." },
-        { "name": "King, M-F.", "self": true },
-        { "name": "McQuaid, J.B." },
-        { "name": "Tidswell, E." },
-        { "name": "Noakes, C.J." },
-        { "name": "Wood, K." },
-        { "name": "Eadie, E." }
+        {
+          "name": "Hiwar, W."
+        },
+        {
+          "name": "Adamson, C.S."
+        },
+        {
+          "name": "Brenner, D.J."
+        },
+        {
+          "name": "Fletcher, L.A."
+        },
+        {
+          "name": "King, M-F.",
+          "self": true
+        },
+        {
+          "name": "McQuaid, J.B."
+        },
+        {
+          "name": "Tidswell, E."
+        },
+        {
+          "name": "Noakes, C.J."
+        },
+        {
+          "name": "Wood, K."
+        },
+        {
+          "name": "Eadie, E."
+        }
       ],
       "year": 2025,
       "journal": "Building and Environment",
       "volume": "274",
       "pages": "112734",
       "doi": "10.1016/j.buildenv.2025.112734",
-      "pdf": null,
-      "image": null,
-      "abstract": "Far-UVC irradiation at 222 nm is a promising technology for inactivating airborne pathogens while remaining safe for human exposure. This study reports experimental measurements in a room-scale chamber to evaluate the effectiveness of Far-UVC in reducing airborne microorganism concentrations, providing quantitative data to inform deployment guidelines for occupied indoor spaces.",
-      "tags": ["infection", "ventilation", "uvc"],
+      "preprint": "https://doi.org/10.2139/ssrn.5046343",
+      "image": "images/publications/hiwar-2025-faruvc.webp",
+      "imageAlt": "Schematic of the ventilated test chamber showing high and low air inlets and outlets, the microorganism source, bioaerosol collection points and surface sampling locations.",
+      "imageCredit": "Fig. 1, Hiwar et al. (2025), Building and Environment",
+      "abstractLabel": "Summary",
+      "abstract": "Far-UVC irradiation at 222 nm is a promising technology for inactivating airborne pathogens while remaining safe for human exposure. This study reports experiments in a ventilated room-scale chamber that quantify how effectively Far-UVC inactivates aerosolised Staphylococcus aureus, in the air and deposited on surfaces, across different ventilation rates, ventilation regimes and numbers of devices, providing quantitative data to inform deployment in occupied indoor spaces.",
+      "tags": [
+        "infection",
+        "ventilation",
+        "uvc",
+        "experimental"
+      ],
       "featured": true,
       "badge": "Highly Cited",
       "citations": 9,
-      "openAccess": true
+      "openAccess": false
     },
     {
       "id": "edwards-2024-wellsriley",
       "title": "The Wells–Riley model revisited: Randomness, heterogeneity, and transient behaviours",
       "authors": [
-        { "name": "Edwards, A.J." },
-        { "name": "King, M-F.", "self": true },
-        { "name": "Noakes, C.J." },
-        { "name": "Peckham, D." },
-        { "name": "López-García, M." }
+        {
+          "name": "Edwards, A.J."
+        },
+        {
+          "name": "King, M-F.",
+          "self": true
+        },
+        {
+          "name": "Noakes, C.J."
+        },
+        {
+          "name": "Peckham, D."
+        },
+        {
+          "name": "López-García, M."
+        }
       ],
       "year": 2024,
       "journal": "Risk Analysis",
-      "volume": "44(9)",
+      "volume": "44",
+      "issue": "9",
       "pages": "2125–2147",
       "doi": "10.1111/risa.14295",
-      "pdf": null,
-      "image": null,
-      "abstract": "The Wells–Riley model is a widely used framework for estimating airborne infection risk in indoor environments. This paper revisits the model to derive explicit formulas accounting for stochastic individual exposure, population heterogeneity in susceptibility, and transient changes in ventilation or occupancy over time, significantly extending the model's applicability to real-world scenarios.",
-      "tags": ["infection", "modelling"],
+      "image": "images/publications/edwards-2024-wellsriley.webp",
+      "imageAlt": "Violin plots of healthcare worker visit length in minutes for five care types: bloods, IV, check, observations and ward rounds.",
+      "imageCredit": "Fig. 1, Edwards et al. (2024) · CC BY 4.0",
+      "tags": [
+        "infection",
+        "modelling",
+        "hospital"
+      ],
       "featured": true,
       "badge": "Editor's Choice",
       "citations": 20,
-      "openAccess": true
+      "openAccess": true,
+      "abstract": "The Wells-Riley model has been widely used to estimate airborne infection risk, typically from a deterministic point of view (i.e., focusing on the average number of infections) or in terms of a per capita probability of infection. Some of its main limitations relate to considering well-mixed air, steady-state concentration of pathogen in the air, a particular amount of time for the indoor interaction, and that all individuals are homogeneous and behave equally. Here, we revisit the Wells-Riley model, providing a mathematical formalism for its stochastic version, where the number of infected individuals follows a Binomial distribution. Then, we extend the Wells-Riley methodology to consider transient behaviours, randomness, and population heterogeneity. In particular, we provide analytical solutions for the number of infections and the per capita probability of infection when: (i) susceptible individuals remain in the room after the infector leaves, (ii) the duration of the indoor interaction is random/unknown, and (iii) infectors have heterogeneous quanta production rates (or the quanta production rate of the infector is random/unknown). We illustrate the applicability of our new formulations through two case studies: infection risk due to an infectious healthcare worker (HCW) visiting a patient, and exposure during lunch for uncertain meal times in different dining settings. Our results highlight that infection risk to a susceptible who remains in the space after the infector leaves can be nonnegligible, and highlight the importance of incorporating uncertainty in the duration of the indoor interaction and the infectivity of the infector when estimating risk.",
+      "abstractLabel": "Abstract"
     },
     {
       "id": "edwards-2023-transient",
       "title": "A mathematical model for assessing transient airborne infection risks in a multi-zone hospital ward",
       "authors": [
-        { "name": "Edwards, A.J." },
-        { "name": "Benson, L." },
-        { "name": "Guo, Z." },
-        { "name": "López-García, M." },
-        { "name": "Noakes, C.J." },
-        { "name": "Peckham, D." },
-        { "name": "King, M-F.", "self": true }
+        {
+          "name": "Edwards, A.J."
+        },
+        {
+          "name": "Benson, L."
+        },
+        {
+          "name": "Guo, Z."
+        },
+        {
+          "name": "López-García, M."
+        },
+        {
+          "name": "Noakes, C.J."
+        },
+        {
+          "name": "Peckham, D."
+        },
+        {
+          "name": "King, M-F.",
+          "self": true
+        }
       ],
       "year": 2023,
       "journal": "Building and Environment",
       "volume": "238",
       "pages": "110344",
       "doi": "10.1016/j.buildenv.2023.110344",
-      "pdf": null,
-      "image": null,
-      "abstract": "Most airborne infection risk models assume steady-state, well-mixed conditions in a single zone. This paper develops a Susceptible–Exposed framework with an adapted Wells–Riley approach to simulate transient infection risk across multiple interconnected zones in a hospital ward, enabling more realistic assessment of how occupant movement, door openings, and ventilation changes affect transmission dynamics.",
-      "tags": ["infection", "modelling", "hospital"],
+      "image": "images/publications/edwards-2023-transient.webp",
+      "imageAlt": "Four panels of transient airborne pathogen concentration in nine ward zones rising towards steady state at 0.5, 1.5, 3 and 6 air changes per hour.",
+      "imageCredit": "Fig. 2, Edwards et al. (2023) · CC BY 4.0",
+      "tags": [
+        "infection",
+        "modelling",
+        "hospital"
+      ],
       "featured": false,
       "citations": 21,
-      "openAccess": true
+      "openAccess": true,
+      "abstract": "Quantification of the parameters influencing airborne infection risks associated with indoor activities in different settings can help in understanding outbreak dynamics and the effective implementation of mitigation strategies. This is particularly important in hospitals, where the consequence of infections amongst vulnerable individuals can be significant. Despite the transient occupancy and inter-connected nature of hospital wards, the majority of airborne risk models assume steady-state conditions and well-mixed air in a single zone. We propose a multi-zone model with both a fixed and time-varying infectious person. We use an adapted version of the Wells–Riley model to estimate transient airborne virus concentration, and account for time-varying behaviour in the indoor setting. Through a coupling with a CONTAM airflow network model, we incorporate the effects of ventilation patterns on inter-zonal flow rates to represent likely airflow in a realistic hospital ward. We use this approach to explore the difference in predictions from transient versus steady-state models across several scenarios. suggest that a steady-state approach could lead to an overestimation of infection risk or underestimation of quanta emission, especially when the infectious person is only present for a short period of time. The difference between models is most apparent in poorly ventilated spaces, illustrating how risks can build over time when infectious occupant movement is more frequent than the removal rate due to ventilation. The model highlights the importance of considering transient factors when assessing infection risks to ensure that the most effective mitigation strategies are implemented to address long and short timescale risks.",
+      "abstractLabel": "Abstract"
     },
     {
       "id": "miller-2022-subway",
       "title": "Modeling the factors that influence exposure to SARS-CoV-2 on a subway train carriage",
       "authors": [
-        { "name": "Miller, D." },
-        { "name": "King, M-F.", "self": true },
-        { "name": "Nally, J." },
-        { "name": "Drodge, J.R." },
-        { "name": "Reeves, G.I." },
-        { "name": "Bate, A.M." },
-        { "name": "López-García, M." },
-        { "name": "Parker, S.T." },
-        { "name": "Noakes, C.J." }
+        {
+          "name": "Miller, D."
+        },
+        {
+          "name": "King, M-F.",
+          "self": true
+        },
+        {
+          "name": "Nally, J."
+        },
+        {
+          "name": "Drodge, J.R."
+        },
+        {
+          "name": "Reeves, G.I."
+        },
+        {
+          "name": "Bate, A.M."
+        },
+        {
+          "name": "Cooper, H."
+        },
+        {
+          "name": "Dalrymple, U."
+        },
+        {
+          "name": "Hall, I."
+        },
+        {
+          "name": "López-García, M."
+        },
+        {
+          "name": "Parker, S.T."
+        },
+        {
+          "name": "Noakes, C.J."
+        }
       ],
       "year": 2022,
       "journal": "Indoor Air",
-      "volume": "32(2)",
+      "volume": "32",
+      "issue": "2",
       "pages": "e12976",
       "doi": "10.1111/ina.12976",
-      "pdf": null,
-      "image": null,
-      "abstract": "This study proposes the Transmission of Virus in Carriages (TVC) model to simulate passenger exposure to SARS-CoV-2 on a subway train, integrating three transmission routes: fomite contact with contaminated surfaces, close-range droplet and aerosol exposure, and long-range airborne transmission. The model provides a quantitative framework for assessing infection risk in enclosed transport environments and evaluating mitigation strategies.",
-      "tags": ["infection", "surfaces", "modelling"],
+      "image": "images/publications/miller-2022-subway.webp",
+      "imageAlt": "Table summarising SARS-CoV-2 exposure routes in the TVC model: fomite, close-range and airborne dose for large droplets and small aerosols by distance from the infectious passenger.",
+      "imageCredit": "Fig. 1, Miller et al. (2022), Indoor Air · CC BY 4.0",
+      "tags": [
+        "infection",
+        "surfaces",
+        "modelling"
+      ],
       "featured": false,
       "citations": 47,
-      "openAccess": false
+      "openAccess": true,
+      "abstract": "We propose the Transmission of Virus in Carriages (TVC) model, a computational model which simulates the potential exposure to SARS-CoV-2 for passengers traveling in a subway rail system train. This model considers exposure through three different routes: fomites via contact with contaminated surfaces; close-range exposure, which accounts for aerosol and droplet transmission within 2 m of the infectious source; and airborne exposure via small aerosols which does not rely on being within 2 m distance from the infectious source. Simulations are based on typical subway parameters and the aim of the study is to consider the relative effect of environmental and behavioral factors including prevalence of the virus in the population, number of people traveling, ventilation rate, and mask wearing as well as the effect of model assumptions such as emission rates. simulate generally low exposures in most of the scenarios considered, especially under low virus prevalence. Social distancing through reduced loading and high mask-wearing adherence is predicted to have a noticeable effect on reducing exposure through all routes. The highest predicted doses happen through close-range exposure, while the fomite route cannot be neglected; exposure through both routes relies on infrequent events involving relatively few individuals. Simulated exposure through the airborne route is more homogeneous across passengers, but is generally lower due to the typically short duration of the trips, mask wearing, and the high ventilation rate within the carriage. The infection risk resulting from exposure is challenging to estimate as it will be influenced by factors such as virus variant and vaccination rates.",
+      "abstractLabel": "Abstract"
     },
     {
       "id": "king-2013-bioaerosol",
       "title": "Bioaerosol deposition in single and two-bed hospital rooms: a numerical and experimental study",
       "authors": [
-        { "name": "King, M-F.", "self": true },
-        { "name": "Noakes, C.J." },
-        { "name": "Sleigh, P.A." },
-        { "name": "Camargo-Valero, M.A." }
+        {
+          "name": "King, M-F.",
+          "self": true
+        },
+        {
+          "name": "Noakes, C.J."
+        },
+        {
+          "name": "Sleigh, P.A."
+        },
+        {
+          "name": "Camargo-Valero, M.A."
+        }
       ],
       "year": 2013,
       "journal": "Building and Environment",
       "volume": "59",
       "pages": "436–447",
       "doi": "10.1016/j.buildenv.2012.09.011",
-      "pdf": null,
-      "image": null,
-      "abstract": "Hospital-acquired infections impose a major burden on healthcare systems worldwide. This combined numerical and experimental study uses CFD simulation and physical aerosol measurements to characterise bioaerosol transport and deposition in single- and two-bed hospital rooms, examining how room geometry, bed configuration, and ventilation affect infection exposure for patients and clinical staff.",
-      "tags": ["cfd", "infection", "hospital"],
+      "pdf": "https://eprints.whiterose.ac.uk/77740/",
+      "image": "images/publications/king-2013-bioaerosol.webp",
+      "imageAlt": "CFD render of a two-bed hospital room with a partition between beds, showing temperature contours and near-floor flow vectors.",
+      "imageCredit": "Fig. 10, King et al. (2013), Building and Environment",
+      "tags": [
+        "cfd",
+        "infection",
+        "hospital",
+        "experimental"
+      ],
       "featured": false,
       "citations": 146,
-      "openAccess": false
+      "openAccess": false,
+      "abstract": "Aerial dispersion of pathogenic microorganisms and subsequent contamination of surfaces is well recognised as a potential transmission route for hospital acquired infection. Simulation approaches such as computational fluid dynamics (CFD) are increasingly used to model particle behaviour in indoor air and the results interpreted to infer infection risk. However there is little validation of such methods in the open literature. This paper considers the ability of CFD simulations to accurately predict spatial distributions of bioaerosol deposition in indoor environments and explores the influence that different room layouts have on deposition patterns. Spatial deposition of aerosolised Staphylococcus aureus was measured in an aerobiology test room arranged in three different layouts: an empty room, a single-bed and a two-bed hospital room. Comparison with CFD simulations using Lagrangian particle tracking demonstrates that a realistic prediction of spatial deposition is feasible, and that a Reynolds Stress (RSM) turbulence model yields significantly better results than the k–ε RNG turbulence model used in most indoor air simulations. Results for all layouts demonstrate that small particle bioaerosols are deposited throughout a room with no clear correlation between relative surface concentration and distance from the source. However, a physical partition separating patients is shown to be effective at reducing cross-contamination of neighbouring patient zones.",
+      "abstractLabel": "Abstract"
     }
-  ],
-  "filterCategories": [
-    { "id": "all", "label": "All" },
-    { "id": "featured", "label": "⭐ Featured" },
-    { "id": "infection", "label": "Infection" },
-    { "id": "cfd", "label": "CFD" },
-    { "id": "ventilation", "label": "Ventilation" },
-    { "id": "modelling", "label": "Modelling" },
-    { "id": "surfaces", "label": "Surfaces" }
   ]
 }
