@@ -171,11 +171,40 @@
     setTimeout(() => { btn.innerHTML = original; btn.classList.remove('copied'); }, 2000);
   });
 
+  /* Show the most recent few; the rest open with one button (or when a link points at one) */
+  const PUBS_SHOWN = 4;
+  const pubMore = document.getElementById('pubMore');
+  const showAllPubs = () => {
+    pubList.querySelectorAll('.pub[hidden]').forEach((li) => { li.hidden = false; });
+    if (pubMore) { pubMore.hidden = true; pubMore.setAttribute('aria-expanded', 'true'); }
+  };
+  const revealTarget = () => {
+    const target = location.hash && document.getElementById(location.hash.slice(1));
+    if (target && target.matches('.pub[hidden]')) { showAllPubs(); target.scrollIntoView(); }
+  };
+  function collapsePubs() {
+    const items = [...pubList.querySelectorAll('.pub')];
+    if (!pubMore || items.length <= PUBS_SHOWN) return;
+    items.slice(PUBS_SHOWN).forEach((li) => { li.hidden = true; });
+    pubMore.textContent = `Show all ${items.length} publications`;
+    pubMore.hidden = false;
+    revealTarget();
+  }
+  if (pubMore) {
+    pubMore.addEventListener('click', () => {
+      const first = pubList.querySelector('.pub[hidden]');
+      showAllPubs();
+      first?.querySelector('a, button')?.focus();
+    });
+  }
+  window.addEventListener('hashchange', revealTarget);
+
   fetch('data/publications.json')
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then((data) => {
       pubs = data.publications;
       pubList.innerHTML = pubs.map(pubCard).join('');
+      collapsePubs();
       if (data.lastUpdated && pubUpdated) {
         const d = new Date(data.lastUpdated);
         pubUpdated.textContent = `List updated ${d.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' })}`;

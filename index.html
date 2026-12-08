@@ -107,7 +107,7 @@
         <!-- HERO -->
         <section class="hero" id="top" aria-labelledby="hero-name">
             <div class="container hero-grid">
-                <div>
+                <div class="hero-copy">
                     <span class="eyebrow">University of Leeds · School of Civil Engineering</span>
                     <h1 id="hero-name">Dr <span class="nowrap">Marco-Felipe</span> King</h1>
                     <p class="hero-role">Lecturer in Building Engineering &amp; Infection Transmission</p>
@@ -247,7 +247,7 @@
                         <a class="more" href="https://www.healthybuildingsnetwork.org/blog/interview_marco.html" target="_blank" rel="noopener">Read my interview <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
                     </article>
 
-                    <article class="role-card" style="--role-color: #8a6fc0">
+                    <article class="role-card" style="--role-color: #23807a">
                         <div class="role-card-top">
                             <span class="role-icon"><i class="fas fa-network-wired" aria-hidden="true"></i></span>
                             <div>
@@ -388,6 +388,9 @@
                 <ul class="pub-list" id="pubList" aria-live="polite">
                     <li class="pub-status"><i class="fas fa-spinner fa-spin" aria-hidden="true"></i> Loading publications…</li>
                 </ul>
+                <div class="pub-more">
+                    <button class="btn btn-outline" id="pubMore" type="button" aria-expanded="false" aria-controls="pubList" hidden>Show all publications</button>
+                </div>
                 <noscript><p class="pub-status">Publications need JavaScript. See the full list on <a href="https://scholar.google.com/citations?user=avLSE_oAAAAJ">Google Scholar</a>.</p></noscript>
                 <p class="visually-hidden" id="copyStatus" role="status"></p>
             </div>
@@ -666,7 +669,7 @@
         <div class="lightbox-inner">
             <div class="lightbox-img"><img src="" alt=""></div>
             <div class="lightbox-foot">
-                <p><a data-lb="link" href="#" target="_blank" rel="noopener"><span data-lb="title"></span></a><small data-lb="credit"></small></p>
+                <p><a data-lb="link" target="_blank" rel="noopener"><span data-lb="title"></span></a><small data-lb="credit"></small></p>
                 <button class="icon-btn" type="button" data-lb="close" aria-label="Close figure"><i class="fas fa-xmark" aria-hidden="true"></i></button>
             </div>
         </div>
